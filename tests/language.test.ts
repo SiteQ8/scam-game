@@ -60,8 +60,18 @@ describe('website copy', () => {
       expect(typeof en === 'string' && en.trim().length > 0, `copy.${k}.en missing`).toBe(true);
       // Markup and placeholders are not prose.
       const prose = (t: string) => t.replace(/<[^>]+>/g, ' ').replace(/\{[a-z_]+\}/g, ' ');
-      arabicOk(prose(ar), `copy.${k}`);
+      // Each line of a text is a paragraph of its own.
+      for (const line of prose(ar).split('\n')) arabicOk(line, `copy.${k}`);
       englishOk(prose(en), `copy.${k}`);
+    }
+  });
+  it('is written without vowel marks, on the built pages too', () => {
+    // The game keeps its marks; the website takes them off the words it borrows from the game.
+    const MARKS = /[\u064B-\u0652\u0670\u061B]/;
+    for (const [k, v] of Object.entries(copy as Record<string, { ar?: string }>)) expect(MARKS.test(v?.ar ?? ''), `copy.${k}`).toBe(false);
+    const docs = join(__dirname, '..', 'docs', 'ar');
+    for (const page of ['index.html', 'privacy/index.html', 'support/index.html', 'press/index.html']) {
+      if (existsSync(join(docs, page))) expect(readFileSync(join(docs, page), 'utf8').split('\n').filter((l) => MARKS.test(l)), page).toEqual([]);
     }
   });
 });

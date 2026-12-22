@@ -16,7 +16,19 @@ const cards = JSON.parse(read('app/src/content/cards.json'));
 const hash = (s) => createHash('sha256').update(s).digest('hex').slice(0, 10);
 
 if (!existsSync(join(root, 'dist/index.html'))) throw new Error('dist/ is missing: run npm run build first');
-rmSync(out, { recursive: true, force: true });
+
+// docs/about/ holds the page about the game and the files of the note and the tour that open on the home pages. They are
+// not made here, so the folder stays as it is, and the two home pages keep the lines that belong to it.
+const guideOf = (page) => {
+  const old = existsSync(join(out, page)) ? readFileSync(join(out, page), 'utf8') : '';
+  return {
+    style: old.match(/<link rel="stylesheet" href="(?:\.\.\/)*about\/guide\.css">\n/)?.[0] ?? '',
+    words: old.match(/<!-- guide -->[\s\S]*?<!-- \/guide -->\n/)?.[0] ?? '',
+  };
+};
+const guide = { en: guideOf('index.html'), ar: guideOf('ar/index.html') };
+mkdirSync(out, { recursive: true });
+for (const f of readdirSync(out)) if (f !== 'about') rmSync(join(out, f), { recursive: true, force: true });
 mkdirSync(join(out, 'assets/fonts'), { recursive: true });
 mkdirSync(join(out, 'img'), { recursive: true });
 
@@ -123,17 +135,18 @@ function markedMessage(id, lang) {
   return fields;
 }
 function ui(lang) {
-  const S = G.S;
+  // The game's own words are brought to the way the website writes Arabic, which checker-view.ts explains.
+  const S = Object.fromEntries(Object.entries(G.S).map(([k, v]) => [k, { [lang]: G.plain(v[lang]) }]));
   return {
     icon: svgIcon,
-    channels: Object.keys(CHANNEL_ICON).map((ch) => ({ icon: CHANNEL_ICON[ch], name: G.CHANNEL_NAMES[ch][lang] })),
+    channels: Object.keys(CHANNEL_ICON).map((ch) => ({ icon: CHANNEL_ICON[ch], name: G.plain(G.CHANNEL_NAMES[ch][lang]) })),
     listen: S.listen[lang],
     caller: byId.get('call-bank-fraud-otp')[lang].card.caller,
     callLabel: S.incomingCall[lang],
     callLine: byId.get('call-bank-fraud-otp')[lang].card.lines[0].text,
     marked: markedMessage('sms-parcel-redelivery-fee', lang),
     packs: ['banking', 'delivery', 'ai'].map((id, i) => ({ id, icon: G.PACKS.find((p) => p.id === id).icon, name: S[`pack_${id}`][lang], pearls: [3, 2, 1][i] })),
-    rank: G.RANKS[1][lang],
+    rank: G.plain(G.RANKS[1][lang]),
     level: S.levelN[lang].replace('{n}', '4'),
     players: (lang === 'ar' ? ['نورة', 'فهد', 'جدتي'] : ['Noura', 'Fahad', 'Grandma']).map((name, i) => ({ name, score: [4, 3, 5][i] })),
     family: S.familyMode[lang],
@@ -153,9 +166,11 @@ function stores(lang) {
 function jsonld(lang) {
   const name = lang === 'ar' ? brand.nameAr || brand.nameEn : brand.nameEn;
   if (!name) return '';
+  // The phones are named only once an app is in its store.
+  const apps = stores(lang).length > 0;
   return JSON.stringify({
     '@context': 'https://schema.org', '@type': 'VideoGame', name, description: copy.meta_desc[lang], inLanguage: ['ar', 'en'],
-    gamePlatform: ['iOS', 'Android', 'Web browser'], applicationCategory: 'GameApplication', operatingSystem: 'iOS, Android',
+    gamePlatform: apps ? ['iOS', 'Android', 'Web browser'] : ['Web browser'], applicationCategory: 'GameApplication', operatingSystem: apps ? 'iOS, Android' : 'Any',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, author: { '@type': 'Person', name: copy.sign_name[lang] },
     ...(R.siteBase(brand) ? { url: `${R.siteBase(brand)}${lang === 'ar' ? 'ar/' : ''}` } : {}),
   }).replace(/</g, '\\u003c');
@@ -172,7 +187,7 @@ function context(lang, path) {
     examples, checker: examples.length ? G.render(examples[0].text, lang, copy.sc_empty[lang]) : { html: '', list: '' },
     stages: (manifest[lang] || {}).stages || {}, loop: loops[lang] || null, ui: ui(lang), stores: stores(lang), storesLive: stores(lang).length > 0,
     trailer, cardCount: cards.length, pressShots: ['home', 'card', 'debrief', 'call', 'packs', 'badges', 'certificate', 'family'],
-    jsonld: path === '' ? jsonld(lang) : '',
+    jsonld: path === '' ? jsonld(lang) : '', guide: path === '' ? guide[lang] : null,
   };
 }
 
@@ -188,7 +203,7 @@ for (const lang of ['en', 'ar']) {
 // The not found page answers any path, so it links from the site root.
 const repoName = (brand.repo || '').split('/')[1] || '';
 const nfRoot = brand.domain ? '/' : `/${repoName}/`;
-const nfCtx = { ...context('en', ''), root: nfRoot, jsonld: '' };
+const nfCtx = { ...context('en', ''), root: nfRoot, jsonld: '', guide: null };
 const nfAr = R.translator(copy, 'ar');
 writeFileSync(join(out, '404.html'), R.notFoundPage(nfCtx).replace('</main>', `  <div lang="ar" dir="rtl"><p><b>${nfAr('nf_title')}</b></p><p>${nfAr('nf_p')}</p><p><a href="${nfRoot}ar/">${nfAr('nf_btn')}</a></p></div>\n</main>`));
 

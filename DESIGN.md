@@ -406,7 +406,7 @@ Rhythm: 10px between sibling tiles, rows and buttons; 12 to 14px inside tiles an
 
 Family mode reads at least 1.3 times larger (the text sizes are 1, 1.12 and 1.25 otherwise), grows every target (icon buttons to 52px, buttons to 60px, verdict buttons to 76px), stacks the two Home tiles and drops the streak chip from the header, since the week tile already shows the streak.
 
-The website is a run of full-bleed fields on a 12-column grid with 24px column gaps, a gutter of clamp(16px, 2.2vw, 32px) and section padding of clamp(80px, 9vw, 140px). It opens on the waterline: mist above, sea below, the surface at 42% of the first screen (34% under 900px, 30% under 700px). The headline is set across the surface, cloth red above and pearl below, and a real game card floats on it. How it works is four fields side by side (sea, mist, brass, sea 2) that share their rows so the cards and the lines align, stacking under 900px. The features are six tiles in two rows of uneven widths on those 12 columns (spans of 5, 4 and 3, then 4, 5 and 3), each as wide as its moment needs; under 1100px they pair up in two columns with the marked message and the privacy line spanning both, and under 700px they stack. The bar tightens again under 420px.
+The website is a run of full-bleed fields on a 12-column grid with 24px column gaps, a gutter of clamp(16px, 2.2vw, 32px) and section padding of clamp(80px, 9vw, 140px). It opens on the waterline: mist above, sea below, the surface at 42% of the first screen (34% under 900px, 30% under 700px). The headline is set across the surface, cloth red above and pearl below, and a real game card lies across it. How it works is four fields side by side (sea, mist, brass, sea 2) that share their rows so the cards and the lines align, stacking under 900px. The features are six tiles in two rows of uneven widths on those 12 columns (spans of 5, 4 and 3, then 4, 5 and 3), each as wide as its moment needs; under 1100px they pair up in two columns with the marked message and the privacy line spanning both, and under 700px they stack. The bar tightens again under 420px and once more under 370px.
 
 ### Named Rules
 **The Thumb Height Rule.** The day's one action sits at the foot of the cloth, at thumb height, with the strand centred in the space above it.
@@ -517,6 +517,7 @@ Drawn on the device at 1080 by 1350: the cloth (from #9a2333 through the cloth t
 - **Type:** headings in Aref Ruqaa at clamp(40px, 5.4vw, 88px), leads in Readex Pro at clamp(20px, 1.8vw, 26px), body at 18px and small text at 16px.
 - **Strands:** drawn as one picture from a pearl, a dull bead and a seat, filling from the right in Arabic; ten graduated pearls make the necklace in the hero.
 - **The checker:** a text field on Site Paper with a 1.5px sea ink rule and 18px corners that turns cloth on focus, beside the game's own answer in its daylight colours.
+- **Motion:** nothing waits for a scroll to appear and nothing drifts. The swipe in the second step is the one moving part, and its button stops it.
 - **The close:** a sentence in the display face with an inline language select on Cloth Lit Corner and a pearl pill that opens the game.
 
 ### Named Rules

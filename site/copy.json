@@ -1,447 +1,316 @@
 {
   "meta_title": { "en": "Swipe left on scams", "ar": "اكشف الاحتيال بسحبة" },
   "meta_desc": {
-    "en": "A free game in Arabic and English. Judge realistic texts, calls, emails and QR codes, then see the exact signs that give a scam away. Offline, with no ads and no account.",
-    "ar": "لعبة مجانية بالعربية والإنجليزية تحكم فيها على رسائل ومكالمات وبريد ورموز QR تحاكي الواقع، ثمّ ترى العلامات التي تكشف الاحتيال، وهي تعمل دون إنترنت وبلا إعلانات ولا حساب."
+    "en": "A free game in Arabic and English. Judge texts, calls, emails and QR codes like the ones people receive, then see the words that gave each scam away. No account and no ads.",
+    "ar": "لعبة مجانية بالعربية والإنجليزية، تحكم فيها على رسائل ومكالمات ورموز QR كالتي تصل إلى الناس، ثم ترى الكلمات التي كشفت كل احتيال، بلا حساب ولا إعلانات."
   },
   "skip": { "en": "Skip to content", "ar": "انتقل إلى المحتوى" },
   "home_link": { "en": "Home", "ar": "الرئيسية" },
-  "nav_label": { "en": "Main", "ar": "القائمة الرئيسية" },
-  "nav_how": { "en": "How it works", "ar": "طريقة اللعب" },
-  "nav_features": { "en": "Features", "ar": "المزايا" },
-  "nav_faq": { "en": "Questions", "ar": "الأسئلة" },
-  "nav_play": { "en": "Play now", "ar": "العب الآن" },
+  "nav_label": { "en": "Pages of this site", "ar": "صفحات الموقع" },
+  "nav_about": { "en": "About", "ar": "عن اللعبة" },
+  "nav_tour": { "en": "Tour", "ar": "جولة" },
   "lang_other": { "en": "عربي", "ar": "English" },
   "lang_other_label": { "en": "النسخة العربية", "ar": "English version" },
   "hero_h1": { "en": "Swipe left on scams", "ar": "اكشف الاحتيال بسحبة" },
+  "hero_l1": { "en": "Swipe left", "ar": "اكشف الاحتيال" },
+  "hero_l2": { "en": "on scams", "ar": "بسحبة" },
   "hero_sub": {
     "en": "A free game where you judge realistic texts, calls, emails and QR codes, then see every sign you missed.",
-    "ar": "لعبة مجانية تحكم فيها على رسائل ومكالمات وبريد ورموز QR تحاكي الواقع، فتكشف لك بعد كل حكم العلامات التي فاتتك."
+    "ar": "لعبة مجانية تصلك فيها رسائل ومكالمات ورموز QR كالتي تصل إلى الناس، فتحكم على كل منها ثم ترى العلامات التي فاتتك."
   },
+  "bar_today": { "en": "Today’s case", "ar": "ملف اليوم" },
   "cta_primary": { "en": "Open today’s case", "ar": "افتح ملف اليوم" },
   "hero_check": { "en": "Check a message you received", "ar": "افحص رسالة وصلتك" },
-  "bar_today": { "en": "Today’s case", "ar": "ملف اليوم" },
-  "bar_note": { "en": "Ten cards, the same for everyone today", "ar": "عشر بطاقات يلعبها الجميع اليوم" },
-  "stage_label": { "en": "Screens from the game", "ar": "شاشات من اللعبة" },
-  "shot_home": { "en": "The home screen with today’s case file", "ar": "الشاشة الرئيسية وعليها ملف اليوم" },
-  "shot_card": { "en": "A text message waiting to be judged", "ar": "رسالة نصية تنتظر حكمك" },
-  "shot_debrief": { "en": "The debrief marking each warning sign in a scam text", "ar": "شرح البطاقة وقد حدد كل علامة تحذير في رسالة احتيال" },
-  "shot_call": { "en": "An incoming call with its transcript", "ar": "مكالمة واردة مع نصها المكتوب" },
-  "shot_journey": { "en": "The journey with its eight chapters", "ar": "المسار بفصوله الثمانية" },
-  "shot_hunt": { "en": "Flag hunt, with the warning signs being tapped", "ar": "صيد العلامات أثناء لمس علامات التحذير" },
-  "shot_party": { "en": "Setting up a game for several players", "ar": "تجهيز تحدٍّ جماعي لعدة لاعبين" },
-  "shot_settings": { "en": "Settings for language, examples and privacy", "ar": "إعدادات اللغة والأمثلة والخصوصية" },
-  "shot_results": { "en": "A closed case with its strand of pearls", "ar": "ملف مغلق ومعه عقد اللؤلؤ" },
-  "shot_checker": { "en": "The message checker with its findings", "ar": "أداة فحص الرسائل ونتيجة الفحص" },
-  "shot_chat": { "en": "A chat card from a stranger", "ar": "بطاقة محادثة من شخص غريب" },
-  "shot_onboarding": { "en": "The first screen of the game", "ar": "الشاشة الأولى في اللعبة" },
-  "shot_packs": { "en": "The card packs on the home screen", "ar": "حزم البطاقات في الشاشة الرئيسية" },
-  "shot_badges": { "en": "Badges and the level pearl", "ar": "الشارات ولؤلؤة المستوى" },
-  "shot_certificate": { "en": "The certificate with the player’s name on it", "ar": "الشهادة وعليها اسم اللاعب" },
-  "shot_family": {
-    "en": "The home screen in family mode, with larger text",
-    "ar": "الشاشة الرئيسية في وضع العائلة بخط أكبر"
-  },
-  "sc_a": { "en": "Paste any message", "ar": "الصق أي رسالة" },
-  "sc_b": { "en": "see what it hides", "ar": "واكشف ما تخفيه" },
   "sc_label": { "en": "Message to check", "ar": "الرسالة التي تريد فحصها" },
-  "sc_hint": { "en": "Edit this message, paste one you received or try another:", "ar": "عدّل هذه الرسالة أو الصق رسالة وصلتك أو جرّب غيرها:" },
-  "sc_try": { "en": "Try another", "ar": "جرّب مثالاً آخر" },
+  "sc_hint": { "en": "Write in the box, paste a message you received, or try one of these:", "ar": "اكتب في المربع أو الصق رسالة وصلتك، أو جرب واحدة من هذه:" },
+  "sc_try": { "en": "Examples", "ar": "أمثلة" },
   "sc_note": {
-    "en": "The check runs in your browser, exactly as it runs in the app. Nothing you type is saved or sent.",
-    "ar": "يجري الفحص في متصفحك كما يجري في اللعبة تماماً، ولا يُحفظ شيء مما تكتبه ولا يُرسل."
+    "en": "The check runs in your browser, exactly as it runs in the game. Nothing you type is saved or sent.",
+    "ar": "يجري الفحص في متصفحك كما يجري في اللعبة، ولا يحفظ الموقع شيئا مما تكتبه ولا يرسله."
   },
   "sc_empty": { "en": "Type or paste a message to check it.", "ar": "اكتب رسالة أو الصقها لتفحصها." },
-  "sc_count": { "en": "{n} marked in the text", "ar": "{n} محددة في النص" },
-  "sc_nomarks": { "en": "Nothing to mark in the text", "ar": "لا شيء يستحق التحديد في النص" },
   "sc_fragment": { "en": "What the checker found", "ar": "ما وجدته أداة الفحص" },
   "how_h2": { "en": "One case a day", "ar": "ملف جديد كل يوم" },
   "how_p": {
     "en": "Everyone gets the same ten cards each day, from the easiest to the hardest, so you can compare results with family and friends.",
-    "ar": "يحصل الجميع على البطاقات العشر نفسها كل يوم مرتبة من الأسهل إلى الأصعب، لذا تستطيع أن تقارن نتيجتك بنتائج عائلتك وأصدقائك."
+    "ar": "عشر بطاقات كل يوم، هي نفسها عند الجميع، مرتبة من الأسهل إلى الأصعب، فتقارن نتيجتك بنتائج أهلك وأصدقائك."
   },
-  "slip_g1": { "en": "Open the case", "ar": "تفتح الملف" },
-  "slip_r1": { "en": "Ten cards from nine kinds of message", "ar": "عشر بطاقات من تسعة أنواع من الرسائل" },
-  "slip_v1": { "en": "10 cards", "ar": "10 بطاقات" },
-  "slip_r2": { "en": "Easiest first, hardest last", "ar": "الأسهل أولاً والأصعب أخيراً" },
-  "slip_v2": { "en": "level 1 to 5", "ar": "المستوى 1 إلى 5" },
-  "slip_g2": { "en": "Each card", "ar": "مع كل بطاقة" },
-  "slip_r3": { "en": "Swipe left for scam, right for legit", "ar": "اسحب يساراً للاحتيال ويميناً للسليم" },
-  "slip_v3": { "en": "1 swipe", "ar": "سحبة واحدة" },
-  "slip_r4": { "en": "See the words that gave it away", "ar": "شاهد الكلمات التي كشفتها" },
-  "slip_v4": { "en": "2 to 4 marks", "ar": "2 إلى 4 علامات" },
-  "slip_r5": { "en": "Score more on hard cards and streaks", "ar": "نقاط أكثر للبطاقات الصعبة والسلاسل" },
-  "slip_v5": { "en": "100+ points", "ar": "100 نقطة فأكثر" },
-  "slip_g3": { "en": "Case closed", "ar": "يُغلق الملف" },
-  "slip_r6": { "en": "Review what fooled you", "ar": "راجع ما خدعك" },
-  "slip_v6": { "en": "every card", "ar": "كل البطاقات" },
-  "slip_r7": { "en": "Share a grid that gives nothing away", "ar": "شارك شبكة لا تكشف الإجابات" },
-  "slip_grid_label": { "en": "A sample grid: seven right, three wrong", "ar": "شبكة نموذجية فيها سبع إجابات صحيحة وثلاث خاطئة" },
-  "slip_total": { "en": "A sharper eye", "ar": "عين أكثر انتباهاً" },
-  "slip_total_v": { "en": "about 3 minutes", "ar": "3 دقائق تقريباً" },
-  "feat_h2": { "en": "Everything in the game", "ar": "كل ما في اللعبة" },
-  "f1_h": { "en": "Nine kinds of message", "ar": "تسعة أنواع من الرسائل" },
-  "f1_p1": {
-    "en": "Texts, app alerts, chats, emails, calls, web pages, QR codes, social posts and marketplace chats.",
-    "ar": "رسائل نصية وإشعارات تطبيقات ومحادثات وبريد إلكتروني ومكالمات وصفحات ويب ورموز QR ومنشورات تواصل اجتماعي ومحادثات بيع وشراء."
+  "hw1": { "en": "First, it arrives the way it would on your phone.", "ar": "تصلك الرسالة كما تصل إلى هاتفك." },
+  "hw2": { "en": "Then you make the call with one swipe.", "ar": "ثم تحكم عليها بسحبة واحدة." },
+  "hw3": { "en": "Next, the game marks the words that gave it away.", "ar": "فتحدد لك اللعبة الكلمات التي كشفتها." },
+  "hw4": { "en": "Every right call adds a pearl to the strand.", "ar": "وكل حكم صائب يضيف إلى العقد لؤلؤة." },
+  "k1_alt": { "en": "A text message about a parcel fee, as it arrives", "ar": "رسالة نصية عن رسوم شحنة كما تصل" },
+  "k2_alt": { "en": "The same card swiped left and labelled scam", "ar": "البطاقة نفسها أثناء سحبها إلى اليسار وعليها كلمة احتيال" },
+  "k2_loop_alt": {
+    "en": "The same card swiped towards scam and then towards legit, its label growing as it tilts",
+    "ar": "البطاقة نفسها تسحب إلى جهة الاحتيال ثم إلى جهة السليم، وتكبر الكلمة التي عليها كلما مالت"
   },
-  "f1_p2": {
-    "en": "Each card looks the way it would on your phone, from the sender line to the link.",
-    "ar": "تظهر كل بطاقة كما تظهر على هاتفك، من اسم المرسل حتى الرابط."
+  "k3_alt": { "en": "The same card with the words that gave it away, numbered", "ar": "البطاقة نفسها وعلى الكلمات التي كشفتها أرقام" },
+  "k4_alt": { "en": "Today’s case closed on the red cloth, with its strand of pearls", "ar": "ملف اليوم مغلقا على القماش الأحمر ومعه عقد اللؤلؤ" },
+  "loop_pause": { "en": "Pause the swipe", "ar": "أوقف السحبة" },
+  "loop_play": { "en": "Play the swipe", "ar": "ابدأ السحبة" },
+  "eye_h": { "en": "Tell the real from the fake", "ar": "اعرف الحقيقي من المزيف" },
+  "eye_p": {
+    "en": "In the pearl trade of the Arabian Gulf, merchants judged each pearl by eye before they bought it. The game asks the same of every message: look closely, then decide.",
+    "ar": "كان تاجر اللؤلؤ في الخليج العربي يفحص اللؤلؤة بعينه قبل أن يشتريها، واللعبة تطلب منك مثل ذلك مع كل رسالة، فتتأملها ثم تحكم."
   },
-  "f2_h": { "en": "Calls you can hear", "ar": "مكالمات تسمعها" },
-  "f2_p1": {
-    "en": "Some cards ring. Answer and listen to the caller while the words appear on screen.",
-    "ar": "بعض البطاقات ترن، فترد وتستمع إلى المتصل بينما تظهر كلماته على الشاشة."
+  "eye_alt": {
+    "en": "Pearlers on their boat at Muharraq in 1911, one rinsing his diving gear in the sea",
+    "ar": "رجال على قارب للغوص في المحرق عام 1911، وأحدهم يغسل عدة الغوص في البحر"
   },
-  "f2_p2": {
-    "en": "The voices were made with ElevenLabs and filtered to sound like a real phone line.",
-    "ar": "صُنعت الأصوات عبر ElevenLabs ثمّ عولجت لتبدو كأنها قادمة عبر خط هاتف حقيقي."
-  },
+  "eye_cap": { "en": "Pearlers working on their diving gear at Muharraq, 1911.", "ar": "رجال يجهزون عدة الغوص في المحرق عام 1911." },
+  "feat_h2": { "en": "Inside the game", "ar": "ماذا في اللعبة" },
   "f3_h": { "en": "Every sign, marked", "ar": "كل علامة واضحة" },
-  "f3_p1": {
-    "en": "After each swipe, the game highlights the exact words that gave the message away and explains each one.",
-    "ar": "بعد كل سحبة تظلل اللعبة الكلمات التي كشفت الرسالة وتشرح كل واحدة منها."
+  "f3_t": { "en": "The warning signs are numbered in the order you read them.", "ar": "علامات التحذير مرقمة بترتيب ورودها في الرسالة." },
+  "f1_h": { "en": "Nine kinds of message", "ar": "تسعة أنواع من الرسائل" },
+  "f1_t": { "en": "Texts, chats, emails, calls, web pages, QR codes and more.", "ar": "رسائل ومحادثات وبريد ومكالمات وصفحات ورموز QR وغيرها." },
+  "f2_h": { "en": "Calls you can hear", "ar": "مكالمات تسمعها" },
+  "f2_t": { "en": "Answer and hear the caller as the words appear.", "ar": "ترد فتسمع المتصل، وتظهر كلماته أمامك." },
+  "fj_h": { "en": "Chapters, packs and badges", "ar": "فصول وحزم وشارات" },
+  "fj_t": {
+    "en": "Eight chapters lead to expert level, each of the six packs has one subject, and the pearl grows with your level.",
+    "ar": "ثمانية فصول تنتهي بمستوى الخبراء، وست حزم لكل منها موضوع، ولؤلؤة تكبر مع مستواك."
   },
-  "f3_p2": {
-    "en": "It marks the traps too: details that feel reassuring but prove nothing, like a familiar sender name.",
-    "ar": "وتحدد الفخاخ أيضاً، أي التفاصيل التي تطمئنك ولا تثبت شيئاً مثل اسم مرسل مألوف."
+  "f6_h": { "en": "Play together on one phone", "ar": "العبوا معا على هاتف واحد" },
+  "ff_h": { "en": "Play together, or in family mode", "ar": "العبوا معا أو بوضع العائلة" },
+  "ff_t": {
+    "en": "Pass one phone around the room, or switch on larger text, calmer motion and no timers.",
+    "ar": "هاتف واحد يدور بينكم، أو وضع بخط أكبر وحركة أهدأ وبلا وقت محدد."
   },
-  "f4_h": { "en": "Eight chapters, six packs", "ar": "ثمانية فصول وست حزم" },
-  "f4_p1": {
-    "en": "The journey runs from first steps to expert, and six themed packs go deeper into bank fraud, deliveries, fake jobs, investment and crypto, fake government services and AI fakes.",
-    "ar": "يبدأ المسار من الخطوات الأولى وينتهي بمستوى الخبراء، بينما تتعمق ست حزم في الاحتيال المصرفي والتوصيل والوظائف الوهمية والاستثمار والعملات الرقمية وانتحال الجهات الحكومية والتزييف بالذكاء الاصطناعي."
+  "f8_h": { "en": "Everything stays on your device", "ar": "كل شيء يبقى على جهازك" },
+  "f8_t": { "en": "Erase your progress any time in Settings.", "ar": "امسح تقدمك متى شئت من الإعدادات." },
+  "f8_frag": {
+    "en": "No account, no ads, no tracking. Your progress stays on your device, in the app and in the browser.",
+    "ar": "لا حساب ولا إعلانات ولا تتبع، ويبقى تقدمك على جهازك في التطبيق وفي المتصفح."
   },
-  "f4_p2": {
-    "en": "In between, beat the clock in a 60 second rush, or hunt the warning signs before time runs out.",
-    "ar": "وبين الفصول تسابق الوقت في سباق الستين ثانية أو تصطاد علامات التحذير قبل نفاده."
+  "ab_h": { "en": "Being careful takes practice", "ar": "الحذر يحتاج إلى تمرين" },
+  "ab_h1": { "en": "Why I made it", "ar": "لماذا صنعتها" },
+  "ab_p1": {
+    "en": "Scam messages reach everyone here: a parcel fee, a blocked account, a prize, a caller who sounds official. Warnings tell us to be careful, but the eye learns the small signs only after it has seen many examples.",
+    "ar": "تصل رسائل الاحتيال إلى الجميع هنا، فمرة رسوم شحنة ومرة حساب موقوف أو جائزة أو متصل يتكلم كأنه موظف رسمي، والتحذيرات تقول لنا احذروا، لكن العين لا تتعود على العلامات الصغيرة إلا إذا رأت أمثلة كثيرة."
   },
-  "f5_h": { "en": "Levels, badges and a streak", "ar": "مستويات وشارات وسلسلة أيام" },
-  "f5_p1": {
-    "en": "Every right call brings the next level closer, and badges mark what you have mastered, from your first catch to every pack.",
-    "ar": "كل حكم صائب يقربك من المستوى التالي، وتشهد الشارات على ما أتقنته من أول احتيال تكشفه حتى إكمال الحزم كلها."
-  },
-  "f5_p2": {
-    "en": "Play the daily case to keep your streak, read a new tip each day, and finish the journey for a certificate with your name to share.",
-    "ar": "العب ملف اليوم لتحافظ على سلسلتك واقرأ نصيحة جديدة كل يوم، ثمّ أكمل المسار لتحصل على شهادة باسمك تشاركها."
-  },
-  "f6_h": { "en": "Play together on one phone", "ar": "العبوا معاً على هاتف واحد" },
-  "f6_p1": {
-    "en": "Pass the phone around the room. Each player judges their own cards and the game keeps the score.",
-    "ar": "مرّروا الهاتف بينكم، فيحكم كل لاعب على بطاقاته وتحسب اللعبة النقاط."
-  },
-  "f6_p2": {
-    "en": "Made for a family evening, a diwaniya or a classroom.",
-    "ar": "تناسب سهرة العائلة والديوانية والفصل الدراسي."
-  },
-  "f7_h": { "en": "Family and seniors mode", "ar": "وضع العائلة وكبار السن" },
-  "f7_p1": {
-    "en": "Family mode makes the text and buttons larger, calms the motion and leaves out the timed challenges.",
-    "ar": "يكبّر وضع العائلة الخط والأزرار ويهدئ الحركة ويترك التحديات المؤقتة جانباً."
-  },
-  "f7_p2": {
-    "en": "Switch it on when you set up the game for a parent or grandparent, or any time in the settings.",
-    "ar": "فعّله حين تجهز اللعبة لأحد والديك أو أجدادك، أو متى شئت من الإعدادات."
-  },
-  "f8_h": { "en": "Nothing leaves your phone", "ar": "لا شيء يغادر هاتفك" },
-  "f8_p1": {
-    "en": "No account, no ads and no tracking. The app works offline and never connects to the internet.",
-    "ar": "لا حساب ولا إعلانات ولا تتبع، والتطبيق يعمل دون إنترنت ولا يتصل به أبداً."
-  },
-  "f8_p2": {
-    "en": "Your progress is kept on your device, and you can erase it from the settings.",
-    "ar": "يبقى تقدمك على جهازك وحده، وتستطيع أن تمسحه من الإعدادات."
-  },
-  "letter_label": { "en": "Why this game exists", "ar": "لماذا صُنعت هذه اللعبة" },
-  "letter_1": {
-    "en": "Scam messages reach everyone here: a parcel fee, a blocked account, a prize, a caller who sounds official.",
-    "ar": "رسائل الاحتيال تصل إلى الجميع هنا، من رسوم شحنة لم تطلبها إلى حساب موقوف أو جائزة لم تشارك فيها أو متصل يبدو رسمياً."
-  },
-  "letter_2": {
-    "en": "Warnings tell us to be careful, but they rarely show what careful looks like. That comes from seeing many examples and learning {mark}the small signs{/mark}: an address that is almost right, the hurry, the request for a code.",
-    "ar": "التحذيرات تطلب منا الحذر لكنها نادراً ما تُرينا شكله، فالحذر يأتي من رؤية أمثلة كثيرة ومن تعلّم {mark}العلامات الصغيرة{/mark} مثل العنوان الذي يكاد يكون صحيحاً والاستعجال وطلب الرمز."
-  },
-  "letter_3": {
-    "en": "So I made this game. Every card follows a trick that scammers really use, in the Arabian Gulf and around the world, with fictional names and links that lead nowhere.",
-    "ar": "لذلك صنعت هذه اللعبة، وكل بطاقة فيها تتبع حيلة يستخدمها المحتالون فعلاً في الخليج العربي وحول العالم، بأسماء وهمية وروابط لا تقود إلى أي مكان."
-  },
-  "letter_4": {
-    "en": "It is free and open source, with no ads, and it never asks for your data. Play the daily case with your family, and if a message ever fools you, {mail}send it to me{/mail} so it can become a card.",
-    "ar": "اللعبة مجانية ومفتوحة المصدر وبلا إعلانات ولا تطلب منك أي بيانات، فالعب ملف اليوم مع عائلتك، وإن خدعتك رسالة يوماً {mail}فأرسلها إليّ{/mail} لتصبح بطاقة في اللعبة."
+  "ab_h2": { "en": "Real tricks, made up names", "ar": "حيل حقيقية وأسماء وهمية" },
+  "ab_p2": {
+    "en": "Every card follows a trick that scammers use, in the Arabian Gulf or elsewhere, with names and links that are made up. The game is free, its code is on GitHub, it has no ads and it never asks for your data.",
+    "ar": "كل بطاقة على مثال حيلة يستخدمها المحتالون في الخليج العربي أو في غيره، وأسماؤها وروابطها وهمية، واللعبة مجانية وشيفرتها على GitHub، ولا إعلانات فيها ولا تطلب منك أي بيانات."
   },
   "sign_name": { "en": "Ali AlEnezi", "ar": "علي العنزي" },
-  "sign_role": { "en": "Security architect in Kuwait", "ar": "مهندس أمن سيبراني من الكويت" },
+  "sign_role": { "en": "Senior security architect in Kuwait", "ar": "مهندس وقيادي في أمن المعلومات في الكويت" },
   "mail_subject": { "en": "A message that fooled someone", "ar": "رسالة خدعت أحدهم" },
+  "ab_btn": { "en": "Send me a scam that fooled you", "ar": "أرسل لي رسالة خدعتك" },
+  "ab_photo_alt": {
+    "en": "A pearl diver in the water beside his boat, holding the rope, at Muharraq in 1911",
+    "ar": "غواص لؤلؤ في الماء بجانب قاربه ممسكا بالحبل في المحرق عام 1911"
+  },
+  "ab_photo_cap": {
+    "en": "A pearl diver at Muharraq, 1911. The game takes its colours from the pearl trade of the Arabian Gulf.",
+    "ar": "غواص لؤلؤ في المحرق عام 1911، ومن تجارة اللؤلؤ في الخليج العربي أخذت اللعبة ألوانها."
+  },
   "faq_h2": { "en": "Questions", "ar": "أسئلة وأجوبة" },
   "q1": { "en": "Is it free?", "ar": "هل اللعبة مجانية؟" },
-  "a1": { "en": "Yes. There are no ads, no purchases and no subscription.", "ar": "نعم، فلا إعلانات فيها ولا مشتريات ولا اشتراكات." },
+  "a1": { "en": "Yes. There are no ads, no purchases and no subscription.", "ar": "نعم، ولا إعلانات فيها ولا مشتريات ولا اشتراك." },
   "q2": { "en": "Does it need the internet?", "ar": "هل تحتاج إلى إنترنت؟" },
   "a2": {
-    "en": "No. The cards, voices and music are all inside the app, so it plays anywhere, even on a plane.",
-    "ar": "لا، فالبطاقات والأصوات والموسيقى كلها داخل التطبيق، لذا تعمل في أي مكان حتى على متن الطائرة."
+    "en": "The browser version does, to load the page and the voices. The iPhone and Android apps carry every card, voice and tune inside them and need no connection.",
+    "ar": "نسخة المتصفح تحتاج إليه لتحميل الصفحة والأصوات، أما تطبيقا آيفون وأندرويد ففيهما كل البطاقات والأصوات والموسيقى ولا يحتاجان إلى اتصال."
   },
   "q3": { "en": "What does it collect?", "ar": "ما البيانات التي تجمعها؟" },
   "a3": {
-    "en": "Nothing. There is no account and no analytics, and your scores stay on your phone.",
-    "ar": "لا شيء، فلا حساب ولا أدوات تحليل، ونتائجك تبقى على هاتفك."
+    "en": "Nothing. There is no account and no analytics, and your scores stay on your device.",
+    "ar": "لا شيء، فلا حساب فيها ولا أدوات تحليل، ونتائجك تبقى على جهازك."
   },
   "q4": { "en": "Are the messages real?", "ar": "هل الرسائل حقيقية؟" },
   "a4": {
-    "en": "They are written to look real and follow tricks that scammers really use, but every name, number and link is fictional. The links lead nowhere and the QR codes only say they are a training example.",
-    "ar": "كُتبت لتبدو حقيقية وتتبع حيلاً يستخدمها المحتالون فعلاً، لكن كل الأسماء والأرقام والروابط وهمية، فالروابط لا تقود إلى أي مكان ورموز QR لا تحمل إلا عبارة تقول إنها مثال للتدريب."
+    "en": "No, but they follow tricks that scammers really use. Every name, number and link in them is made up. The links do not open and the QR codes only say that they are a training example.",
+    "ar": "لا، لكنها على مثال الحيل التي يستخدمها المحتالون، وكل ما فيها من أسماء وأرقام وروابط وهمي، فالروابط لا تفتح ورموز QR ليس فيها إلا عبارة تقول إنها مثال للتدريب."
   },
   "q5": { "en": "Why are some cards genuine?", "ar": "لماذا بعض البطاقات سليمة؟" },
   "a5": {
-    "en": "Because real life is mixed. A game where everything is a scam would teach you to distrust your own bank, so every daily case holds at least three genuine cards.",
-    "ar": "لأن الواقع مختلط، واللعبة التي تجعل كل شيء احتيالاً تعلّمك أن تشك حتى في بنكك، لذا يضم كل ملف يومي ثلاث بطاقات سليمة على الأقل."
+    "en": "Because what reaches your phone is mixed. If everything in the game were a scam you would learn to doubt your own bank, so every daily case holds at least three genuine cards.",
+    "ar": "لأن ما يصلك خليط من هذا وذاك، ولو كان كل شيء في اللعبة احتيالا لشككت حتى في بنكك، لذلك في كل ملف يومي ثلاث بطاقات سليمة على الأقل."
   },
-  "q6": { "en": "Which languages and regions?", "ar": "ما اللغات والمناطق المتاحة؟" },
+  "q6": { "en": "Which languages and regions?", "ar": "بأي لغة، ومن أين الأمثلة؟" },
   "a6": {
-    "en": "Arabic and English. In the settings you can choose examples from the Arabian Gulf, from around the world, or both.",
-    "ar": "العربية والإنجليزية، وتستطيع أن تختار من الإعدادات أمثلة من الخليج العربي أو من حول العالم أو من الاثنين معاً."
+    "en": "Arabic and English. In the settings you choose examples from the Arabian Gulf, from around the world, or both.",
+    "ar": "بالعربية والإنجليزية، وتختار من الإعدادات أمثلة من الخليج العربي أو من حول العالم أو من الاثنين معا."
   },
-  "q7": { "en": "How is the daily case chosen?", "ar": "كيف يُختار ملف اليوم؟" },
+  "q7": { "en": "What decides the cards of the day?", "ar": "ما الذي يحدد بطاقات اليوم؟" },
   "a7": {
-    "en": "Everyone on the same edition gets the same ten cards on the same day, so you can compare results without spoiling the answers.",
-    "ar": "يحصل كل من يلعب النسخة نفسها على البطاقات العشر نفسها في اليوم نفسه، لذا تستطيع أن تقارن نتيجتك بغيرك دون أن تكشف الإجابات."
+    "en": "The date and the edition, Gulf or worldwide. Everyone who plays the same edition gets the same ten cards that day, so you can compare results without giving the answers away.",
+    "ar": "التاريخ والنسخة، أي نسخة الخليج العربي أو النسخة العالمية، فمن يلعب النسخة نفسها يجد البطاقات العشر نفسها في ذلك اليوم، وتقارن نتيجتك بنتيجته دون أن تكشف له الإجابات."
   },
   "q8": { "en": "Can I check a message I received?", "ar": "هل أستطيع أن أفحص رسالة وصلتني؟" },
   "a8": {
-    "en": "Yes. The checker looks for common warning signs on your device. It cannot prove that a message is safe, so when in doubt, contact the sender through a number you already trust.",
-    "ar": "نعم، فأداة الفحص تبحث عن علامات التحذير الشائعة على جهازك، لكنها لا تستطيع أن تثبت أن الرسالة آمنة، لذا إن ساورك الشك فتواصل مع الجهة من رقم تثق به."
+    "en": "Yes, in the game and on this page. The checker looks for common warning signs. It cannot prove that a message is safe, so when in doubt, contact the sender on a number you already trust.",
+    "ar": "نعم، في اللعبة وفي هذه الصفحة أداة تبحث في الرسالة عن علامات التحذير الشائعة، لكنها لا تثبت أن الرسالة آمنة، فإذا شككت فاتصل بالجهة على رقم تعرفه."
   },
-  "q9": { "en": "Who is it for?", "ar": "لمن صُنعت هذه اللعبة؟" },
+  "q9": { "en": "Who is it for?", "ar": "لمن هذه اللعبة؟" },
   "a9": {
-    "en": "Anyone with a phone. Playing together makes it easy to enjoy with family or a class.",
-    "ar": "لكل من يملك هاتفاً، والتحدي الجماعي يسهّل اللعب مع العائلة أو مع طلاب الفصل."
+    "en": "Anyone with a phone. The group game suits a family, a diwaniya or a class.",
+    "ar": "لكل من يحمل هاتفا، واللعب الجماعي يناسب العائلة والديوانية والفصل الدراسي."
   },
-  "q10": { "en": "Is it open source?", "ar": "هل هي مفتوحة المصدر؟" },
+  "q10": { "en": "Can I see the code?", "ar": "هل أستطيع أن أرى الشيفرة؟" },
   "a10": {
-    "en": "Yes. The code and every card are public on GitHub, so anyone can check them or suggest a new card.",
-    "ar": "نعم، فالشيفرة وكل البطاقات منشورة على GitHub، ويستطيع أي شخص أن يراجعها أو يقترح بطاقة جديدة."
+    "en": "Yes. The code and every card are on GitHub under the MIT License, and anyone can check them or suggest a new card.",
+    "ar": "نعم، فالشيفرة والبطاقات كلها على GitHub برخصة MIT، ويستطيع أي شخص أن يراجعها أو يقترح بطاقة جديدة."
   },
-  "q11": { "en": "A real scam reached me. What now?", "ar": "وصلتني رسالة احتيال حقيقية، فماذا أفعل؟" },
+  "q11": { "en": "A real scam reached me. What now?", "ar": "وصلتني رسالة احتيال، فماذا أفعل؟" },
   "a11": {
     "en": "Don’t tap the link and don’t reply. If you shared card details or a code, call your bank on the number printed on your card, then report it to the authorities in your country.",
-    "ar": "لا تضغط الرابط ولا ترد، وإن شاركت بيانات بطاقتك أو رمزاً فاتصل ببنكك فوراً من الرقم المطبوع على البطاقة، ثمّ بلّغ الجهات المختصة في بلدك."
+    "ar": "لا تضغط الرابط ولا ترد، فإن كنت قد أعطيتهم بيانات بطاقتك أو رمز التحقق فاتصل ببنكك فورا على الرقم المطبوع على البطاقة، ثم أبلغ الجهة المختصة في بلدك."
   },
   "q12": { "en": "Where can I get it?", "ar": "من أين أحصل عليها؟" },
   "a12_soon": {
     "en": "Play the full game in your browser now. The App Store and Google Play versions are coming soon.",
-    "ar": "العبها كاملة من متصفحك الآن، ونسختا App Store و Google Play قريباً."
+    "ar": "تلعبها الآن كاملة في متصفحك، وتصدر نسختا App Store وGoogle Play قريبا."
   },
-  "soon_apps": { "en": "iPhone and Android apps coming soon", "ar": "تطبيقا آيفون وأندرويد قريباً" },
-  "a12_live": {
-    "en": "On the App Store and Google Play, or in your browser on this site.",
-    "ar": "من App Store و Google Play، أو من متصفحك عبر هذا الموقع."
+  "a12_live": { "en": "On the App Store and Google Play, or in your browser on this site.", "ar": "من App Store أو Google Play، أو في متصفحك من هذا الموقع." },
+  "cta_lead": { "en": "Today’s case", "ar": "ملف اليوم" },
+  "cta_in_en": { "en": "in English", "ar": "بالإنجليزية" },
+  "cta_in_ar": { "en": "in Arabic", "ar": "بالعربية" },
+  "cta_go": { "en": "Open it", "ar": "افتحه" },
+  "cta_lang_label": { "en": "Language", "ar": "اللغة" },
+  "cta_note": { "en": "It opens in your browser, free. The iPhone and Android apps are coming soon.", "ar": "يفتح في متصفحك مجانا، وتطبيقا آيفون وأندرويد قريبا." },
+  "cta_note_live": {
+    "en": "It opens in your browser, free, and the apps are on the App Store and Google Play.",
+    "ar": "يفتح في متصفحك مجانا، والتطبيق في App Store وGoogle Play."
   },
-  "cta_h2_1": { "en": "Your case", "ar": "ملفك" },
-  "cta_h2_2": { "en": "is open", "ar": "مفتوح" },
-  "cta_p": {
-    "en": "Play today’s case right here. Your progress carries over when you open the game full screen.",
-    "ar": "العب ملف اليوم هنا مباشرة، وسينتقل تقدمك معك حين تفتح اللعبة بملء الشاشة."
-  },
-  "cta_frame": { "en": "The game, ready to play", "ar": "اللعبة جاهزة للعب" },
-  "cta_stores": { "en": "Get the app", "ar": "حمّل التطبيق" },
-  "foot_what": { "en": "A game against scams, made in Kuwait", "ar": "لعبة ضد الاحتيال، صُنعت في الكويت" },
+  "foot_what": { "en": "A game about scams, made in Kuwait", "ar": "لعبة عن الاحتيال، صنعت في الكويت" },
   "foot_play": { "en": "Play", "ar": "العب" },
   "foot_privacy": { "en": "Privacy", "ar": "الخصوصية" },
-  "foot_support": { "en": "Support", "ar": "الدعم" },
+  "foot_support": { "en": "Support", "ar": "المساعدة" },
   "foot_press": { "en": "Press kit", "ar": "للإعلام" },
-  "foot_code": { "en": "Source code", "ar": "الشيفرة المصدرية" },
+  "foot_code": { "en": "Code on GitHub", "ar": "الشيفرة على GitHub" },
   "foot_copy": { "en": "© 2026 Ali AlEnezi", "ar": "© 2026 علي العنزي" },
+  "foot_credit": { "en": "Photographs of Muharraq in 1911 from Wikimedia Commons", "ar": "صور المحرق عام 1911 من ويكيميديا كومنز" },
   "pv_title": { "en": "Privacy", "ar": "الخصوصية" },
-  "pv_desc": { "en": "The game collects nothing about you and never connects to the internet.", "ar": "اللعبة لا تجمع أي معلومة عنك ولا تتصل بالإنترنت أبداً." },
-  "pv_updated": { "en": "Updated 23 October 2026", "ar": "آخر تحديث في 23 أكتوبر 2026" },
+  "pv_desc": { "en": "What the game keeps on your device, and what this website does with your visit.", "ar": "ما تحفظه اللعبة على جهازك، وما يفعله هذا الموقع بزيارتك." },
+  "pv_updated": { "en": "Updated 22 December 2026", "ar": "آخر تحديث في 22 ديسمبر 2026" },
   "pv_lead": {
     "en": "The game collects nothing about you. There is no account, no ads, no analytics and no tracking, and the app never connects to the internet.",
-    "ar": "لا تجمع اللعبة أي معلومة عنك، فلا حساب ولا إعلانات ولا أدوات تحليل ولا تتبع، والتطبيق لا يتصل بالإنترنت أبداً."
+    "ar": "لا تجمع اللعبة أي معلومة عنك، فلا حساب فيها ولا إعلانات ولا أدوات تحليل ولا تتبع، والتطبيق لا يتصل بالإنترنت أبدا."
   },
   "pv_h1": { "en": "What stays on your device", "ar": "ما يبقى على جهازك" },
   "pv_p1": {
-    "en": "Your settings, scores, streaks, badges and the name you put on your certificate are saved on your device so you can continue where you left off. They never leave it. You can erase them at any time with Erase my progress in the settings, or by deleting the app.",
-    "ar": "تُحفظ إعداداتك ونقاطك وسلاسلك وشاراتك والاسم الذي تكتبه على شهادتك على جهازك لتكمل من حيث توقفت، ولا تغادره أبداً، وتستطيع أن تمسحها متى شئت عبر خيار «امسح تقدمي» في الإعدادات أو بحذف التطبيق."
+    "en": "Your settings, scores, streaks, badges and the name you put on your certificate are saved on your device, so you can continue where you left off. They never leave it.\nYou can erase them at any time with Erase my progress in the settings, or by deleting the app.",
+    "ar": "تحفظ اللعبة على جهازك إعداداتك ونقاطك وسلاسلك وشاراتك والاسم الذي تكتبه على شهادتك، لتكمل من حيث توقفت، ولا يخرج منها شيء من الجهاز.\nوتمسحها متى شئت بخيار «امسح تقدمي» في الإعدادات أو بحذف التطبيق."
   },
   "pv_h2": { "en": "The message checker", "ar": "أداة فحص الرسائل" },
   "pv_p2": {
     "en": "A message you paste into the checker is examined on your device and discarded when you leave the screen. It is never saved or sent anywhere.",
-    "ar": "الرسالة التي تلصقها في أداة الفحص تُفحص على جهازك وتُهمل حين تغادر الشاشة، فلا تُحفظ ولا تُرسل إلى أي مكان."
+    "ar": "الرسالة التي تلصقها في أداة الفحص تبقى على جهازك وتزول حين تغادر الشاشة، فلا تحفظها اللعبة ولا ترسلها إلى أي مكان."
   },
   "pv_h3": { "en": "Permissions", "ar": "الأذونات" },
   "pv_p3": {
-    "en": "The app asks for no access to your contacts, location, camera, microphone, photos or notifications. It uses vibration for feedback, which you can turn off in the settings. When you share a result, a tip or your certificate, the app hands it to your phone’s share sheet and you choose where it goes; it sends nothing by itself.",
-    "ar": "لا يطلب التطبيق الوصول إلى جهات الاتصال ولا الموقع ولا الكاميرا ولا الميكروفون ولا الصور ولا الإشعارات، ويستخدم الاهتزاز للتنبيه اللمسي وتستطيع إيقافه من الإعدادات، وحين تشارك نتيجة أو نصيحة أو شهادتك يسلّمها التطبيق إلى قائمة المشاركة في هاتفك فتختار أنت وجهتها، فهو لا يرسل شيئاً من تلقاء نفسه."
+    "en": "The app asks for no access to your contacts, location, camera, microphone, photos or notifications. It vibrates as you play, and you can turn that off in the settings.\nWhen you share a result, a tip or your certificate, the app hands it to your phone’s share sheet and you choose where it goes. It sends nothing by itself.",
+    "ar": "لا يطلب التطبيق إذنا بالوصول إلى جهات الاتصال ولا الموقع ولا الكاميرا ولا الميكروفون ولا الصور ولا الإشعارات، ويهتز الهاتف أثناء اللعب وتستطيع أن توقف ذلك من الإعدادات.\nوحين تشارك نتيجة أو نصيحة أو شهادتك يسلمها التطبيق إلى قائمة المشاركة في هاتفك فتختار أنت وجهتها، ولا يرسل شيئا من تلقاء نفسه."
   },
-  "pv_h4": { "en": "This website and the web version", "ar": "هذا الموقع ونسخة الويب" },
+  "pv_h4": { "en": "This website and the browser version", "ar": "هذا الموقع ونسخة المتصفح" },
   "pv_p4": {
-    "en": "This site is hosted on GitHub Pages. It sets no cookies and loads no scripts or fonts from anyone else. GitHub may record visitors’ IP addresses in its server logs for security, as its privacy statement explains. The web version of the game keeps your progress in your browser’s local storage, on your device only.",
-    "ar": "يُستضاف هذا الموقع على GitHub Pages، ولا يضع ملفات تعريف ارتباط ولا يحمّل نصوصاً برمجية أو خطوطاً من أي جهة أخرى، وقد تسجل GitHub عناوين IP للزوار في سجلات خوادمها لأغراض أمنية كما يوضح بيان الخصوصية لديها، بينما تحفظ نسخة الويب من اللعبة تقدمك في التخزين المحلي لمتصفحك على جهازك وحده."
+    "en": "This site is hosted on GitHub Pages. It sets no cookies and loads no scripts or fonts from anyone else. GitHub may record visitors’ IP addresses in its server logs for security, as its privacy statement explains.\nYour browser remembers three things: your progress in the game, the language you chose, and that you have read the note shown on a first visit. They stay in the browser, and you can clear them there.",
+    "ar": "الموقع مستضاف على GitHub Pages، ولا يضع ملفات تعريف ارتباط ولا يستعين ببرامج أو خطوط من أي جهة أخرى، وقد تسجل GitHub عناوين IP للزوار في سجلات خوادمها لأغراض أمنية كما يوضح بيان الخصوصية لديها.\nويتذكر متصفحك ثلاثة أشياء هي تقدمك في اللعبة واللغة التي اخترتها وأنك قرأت التنويه الذي يظهر في أول زيارة، وكلها تبقى في المتصفح وتستطيع أن تمسحها منه."
   },
   "pv_h5": { "en": "Children", "ar": "الأطفال" },
-  "pv_p5": {
-    "en": "The game collects no personal information from anyone, children included.",
-    "ar": "لا تجمع اللعبة أي معلومات شخصية من أي شخص، ومن ذلك الأطفال."
-  },
+  "pv_p5": { "en": "The game collects no personal information from anyone, children included.", "ar": "لا تجمع اللعبة معلومات شخصية من أحد، صغيرا كان أو كبيرا." },
   "pv_h6": { "en": "Changes", "ar": "التغييرات" },
   "pv_p6": {
     "en": "If this policy changes, the new version will be published on this page with a new date.",
-    "ar": "إذا تغيرت هذه السياسة فستُنشر نسختها الجديدة في هذه الصفحة مع تاريخ جديد."
+    "ar": "إذا تغير شيء من هذه السياسة فستجد نسختها الجديدة في هذه الصفحة وعليها تاريخ جديد."
   },
   "pv_h7": { "en": "Contact", "ar": "التواصل" },
   "pv_p7": { "en": "Questions about privacy go to {email}.", "ar": "أرسل أسئلتك عن الخصوصية إلى {email}." },
-  "su_title": { "en": "Support", "ar": "الدعم" },
-  "su_desc": { "en": "Get help with the game, suggest a card or report a problem.", "ar": "احصل على المساعدة في اللعبة أو اقترح بطاقة أو أبلغ عن مشكلة." },
+  "su_title": { "en": "Support", "ar": "المساعدة" },
+  "su_desc": { "en": "Get help with the game, suggest a card or report a problem.", "ar": "اطلب المساعدة في اللعبة أو اقترح بطاقة أو أبلغ عن مشكلة." },
   "su_lead": {
-    "en": "Something not working, or a scam you think the game should include? Write to {email}.",
-    "ar": "إن واجهتك مشكلة أو وصلتك رسالة احتيال ترى أنها تستحق مكاناً في اللعبة فاكتب إلى {email}."
+    "en": "Is something not working, or did a scam reach you that belongs in the game? Write to {email}.",
+    "ar": "إن واجهتك مشكلة، أو وصلتك رسالة احتيال تستحق مكانا في اللعبة، فاكتب إلى {email}."
   },
   "su_h1": { "en": "When you write", "ar": "حين تكتب" },
   "su_p1": {
     "en": "Include the version shown under About in the settings and your phone model. A screenshot helps.",
-    "ar": "اذكر رقم الإصدار الظاهر في «عن اللعبة» ضمن الإعدادات مع طراز هاتفك، وأرفق لقطة شاشة إن أمكن."
+    "ar": "اذكر رقم الإصدار الذي تجده تحت «عن اللعبة» في الإعدادات وطراز هاتفك، وأرفق صورة للشاشة إن أمكن."
   },
   "su_h2": { "en": "Suggest a card", "ar": "اقترح بطاقة" },
   "su_p2": {
     "en": "Send the message that fooled someone you know, with names, numbers and links removed. If it teaches something new, it may become a card.",
-    "ar": "أرسل الرسالة التي خدعت شخصاً تعرفه بعد أن تحذف منها الأسماء والأرقام والروابط، فإن كانت تعلّم شيئاً جديداً فقد تصبح بطاقة في اللعبة."
+    "ar": "أرسل الرسالة التي خدعت شخصا تعرفه بعد أن تحذف منها الأسماء والأرقام والروابط، فإن كان فيها درس جديد فقد تصبح بطاقة في اللعبة."
   },
   "su_h3": { "en": "Quick fixes", "ar": "حلول سريعة" },
   "su_f1": {
     "en": "No sound: check Sound effects and Music in the settings, and your phone’s silent switch.",
-    "ar": "لا يوجد صوت: تأكد من تفعيل المؤثرات الصوتية والموسيقى في الإعدادات ومن أن هاتفك ليس على الوضع الصامت."
+    "ar": "لا تسمع صوتا: تأكد من أن المؤثرات الصوتية والموسيقى تعمل في الإعدادات، وأن هاتفك ليس على الوضع الصامت."
   },
   "su_f2": {
     "en": "Calls wait for a tap: turn on Play calls automatically in the settings.",
-    "ar": "المكالمات لا تبدأ وحدها: فعّل خيار «شغّل المكالمات تلقائياً» من الإعدادات."
+    "ar": "المكالمات لا تبدأ وحدها: اختر «شغل المكالمات تلقائيا» من الإعدادات."
   },
-  "su_f3": { "en": "Text too small: choose a larger Text size in the settings.", "ar": "النص صغير: اختر حجماً أكبر من «حجم النص» في الإعدادات." },
-  "su_f4": { "en": "Start again from zero: Erase my progress in the settings.", "ar": "تريد البدء من الصفر: اختر «امسح تقدمي» من الإعدادات." },
-  "su_f5": { "en": "Wrong language: change it under Language in the settings.", "ar": "اللغة غير مناسبة: غيّرها من «اللغة» في الإعدادات." },
+  "su_f3": { "en": "Text too small: choose a larger Text size in the settings.", "ar": "الخط صغير: اختر خطا أكبر من «حجم النص» في الإعدادات." },
+  "su_f4": { "en": "Start again from zero: choose Erase my progress in the settings.", "ar": "تريد أن تبدأ من الصفر: اختر «امسح تقدمي» من الإعدادات." },
+  "su_f5": { "en": "Wrong language: change it under Language in the settings.", "ar": "اللغة ليست لغتك: اختر غيرها من «اللغة» في الإعدادات." },
   "su_h4": { "en": "Accessibility", "ar": "سهولة الاستخدام" },
   "su_p4": {
     "en": "The game offers larger text, reduced motion, a light and a dark theme, and a written transcript for every call. If anything gets in your way, please tell me.",
-    "ar": "تتيح اللعبة نصاً أكبر وتقليلاً للحركة ومظهرين فاتحاً وداكناً ونصاً مكتوباً لكل مكالمة، وإن أعاقك أي شيء فأخبرني."
+    "ar": "في اللعبة خط أكبر وحركة أقل ومظهر فاتح وآخر داكن ونص مكتوب لكل مكالمة، وإن بقي ما يعيقك فأخبرني."
   },
   "pr_title": { "en": "Press kit", "ar": "للإعلام" },
-  "pr_desc": { "en": "Facts, descriptions, screenshots and the app icon, free to use when writing about the game.", "ar": "حقائق وأوصاف ولقطات شاشة وأيقونة التطبيق، يمكنك استخدامها بحرية حين تكتب عن اللعبة." },
+  "pr_desc": {
+    "en": "Facts, descriptions, screenshots and the app icon, free to use when writing about the game.",
+    "ar": "حقائق وأوصاف وصور من اللعبة وأيقونتها، استخدمها كما تشاء حين تكتب عنها."
+  },
   "pr_lead": {
     "en": "A free swipe game that trains people to spot scams in texts, calls, emails, chats, web pages and QR codes, in Arabic and English.",
-    "ar": "لعبة سحب مجانية تدرّب الناس على كشف الاحتيال في الرسائل والمكالمات والبريد والمحادثات والصفحات ورموز QR، بالعربية والإنجليزية."
+    "ar": "لعبة مجانية بالعربية والإنجليزية تدرب الناس على كشف الاحتيال في الرسائل والمكالمات والبريد والمحادثات والصفحات ورموز QR، ويحكم فيها اللاعب بسحبة من إصبعه."
   },
   "pr_h_facts": { "en": "Facts", "ar": "حقائق" },
   "pr_k_name": { "en": "Name", "ar": "الاسم" },
   "pr_k_dev": { "en": "Made by", "ar": "من صنع" },
   "pr_v_dev": { "en": "Ali AlEnezi, Kuwait", "ar": "علي العنزي، الكويت" },
   "pr_k_platforms": { "en": "Platforms", "ar": "المنصات" },
-  "pr_v_platforms": { "en": "iPhone, Android and the web", "ar": "آيفون وأندرويد والويب" },
-  "pr_v_platforms_soon": { "en": "The web now, iPhone and Android coming soon", "ar": "الويب الآن، وآيفون وأندرويد قريباً" },
+  "pr_v_platforms": { "en": "iPhone, Android and the web", "ar": "آيفون وأندرويد والمتصفح" },
+  "pr_v_platforms_soon": { "en": "The web now, iPhone and Android coming soon", "ar": "المتصفح الآن، وآيفون وأندرويد قريبا" },
   "pr_k_langs": { "en": "Languages", "ar": "اللغات" },
   "pr_v_langs": { "en": "Arabic and English", "ar": "العربية والإنجليزية" },
   "pr_k_price": { "en": "Price", "ar": "السعر" },
   "pr_v_price": { "en": "Free, with no ads and no purchases", "ar": "مجانية بلا إعلانات ولا مشتريات" },
   "pr_k_content": { "en": "Inside", "ar": "المحتوى" },
-  "pr_v_content": { "en": "{cards} cards in nine channels, eight chapters, six themed packs and five ways to play", "ar": "{cards} بطاقة في تسع قنوات وثمانية فصول وست حزم موضوعية وخمس طرق للعب" },
+  "pr_v_content": {
+    "en": "{cards} cards of nine kinds, eight chapters, six packs and five ways to play",
+    "ar": "{cards} بطاقة من تسعة أنواع، وثمانية فصول، وست حزم، وخمس طرق للعب"
+  },
   "pr_k_privacy": { "en": "Privacy", "ar": "الخصوصية" },
-  "pr_v_privacy": { "en": "Collects no data and works offline", "ar": "لا تجمع أي بيانات وتعمل دون إنترنت" },
+  "pr_v_privacy": { "en": "Collects no data, and the apps work offline", "ar": "لا تجمع أي بيانات، والتطبيق يعمل بلا إنترنت" },
   "pr_k_contact": { "en": "Contact", "ar": "التواصل" },
   "pr_h_about": { "en": "About the game", "ar": "عن اللعبة" },
   "pr_about_1": {
-    "en": "Every card is a realistic message on a phone screen. Players swipe left for scam and right for legit, and a debrief then highlights the exact words that gave it away, with a lesson for next time.",
-    "ar": "كل بطاقة رسالة تحاكي ما يظهر على شاشة الهاتف، فيسحبها اللاعب يساراً إن رآها احتيالاً ويميناً إن رآها سليمة، ثمّ يظلل الشرح الكلمات التي كشفتها ويقدم درساً للمرة القادمة."
+    "en": "Every card is a realistic message on a phone screen. Players swipe left for scam and right for legit. The game then highlights the exact words that gave it away and ends with a lesson for next time.",
+    "ar": "كل بطاقة رسالة كالتي تظهر على شاشة الهاتف، يسحبها اللاعب إلى اليسار إن رآها احتيالا وإلى اليمين إن رآها سليمة، ثم تحدد اللعبة الكلمات التي كشفتها وتختم بدرس للمرة القادمة."
   },
   "pr_about_2": {
-    "en": "The game has a daily case shared by everyone, a journey of eight chapters, six themed card packs, a 60 second rush, a flag hunt, a party mode for one phone and an offline checker for messages players actually receive. Levels, badges, a daily streak, a tip each day, a family mode with larger text and a certificate for the whole journey keep players coming back. Calls are voiced and every example is fictional.",
-    "ar": "تضم اللعبة ملفاً يومياً يلعبه الجميع ومساراً من ثمانية فصول وست حزم موضوعية من البطاقات وسباقاً مدته ستون ثانية وصيداً للعلامات وتحدياً جماعياً على هاتف واحد وأداة فحص تعمل دون إنترنت للرسائل التي تصل اللاعبين فعلاً، وتعيد المستويات والشارات وسلسلة الأيام والنصيحة اليومية ووضع العائلة بخطه الأكبر وشهادة إتمام المسار اللاعبين إليها، والمكالمات فيها مسموعة وكل أمثلتها وهمية."
+    "en": "There is a daily case that everyone shares, a journey of eight chapters, six packs, a 60 second rush, a flag hunt, a group game on one phone, and a checker for messages that players really receive.\nPlayers earn levels and 31 badges, read a tip each day, can switch on a family mode with larger text, and get a certificate at the end of the journey. The calls are voiced, and every example is fictional.",
+    "ar": "في اللعبة ملف يومي يلعبه الجميع، ومسار من ثمانية فصول، وست حزم من البطاقات، وسباق من ستين ثانية، وصيد للعلامات، ولعب جماعي على هاتف واحد، وأداة تفحص الرسائل التي تصل إلى اللاعب فعلا.\nوفيها مستويات و31 شارة ونصيحة كل يوم، ووضع للعائلة بخط أكبر، وشهادة لمن ينهي المسار، والمكالمات فيها مسموعة وأمثلتها كلها وهمية."
   },
+  "pr_h_trailer": { "en": "Trailer", "ar": "المقطع الدعائي" },
+  "pr_trailer_p": { "en": "Half a minute of the real game, narrated in Arabic and English.", "ar": "نصف دقيقة من اللعبة نفسها، بتعليق بالعربية وآخر بالإنجليزية." },
+  "pr_trailer_en": { "en": "Trailer in English, MP4", "ar": "المقطع بالإنجليزية، ملف MP4" },
+  "pr_trailer_ar": { "en": "Trailer in Arabic, MP4", "ar": "المقطع بالعربية، ملف MP4" },
+  "pr_trailer_label": { "en": "The trailer, with sound", "ar": "المقطع الدعائي مع الصوت" },
   "pr_h_assets": { "en": "Downloads", "ar": "التنزيلات" },
-  "pr_icon": { "en": "App icon, PNG, 1024 pixels", "ar": "أيقونة التطبيق، PNG بحجم 1024 بكسل" },
-  "pr_mark": { "en": "Logo mark, SVG", "ar": "شعار اللعبة، SVG" },
-  "pr_shots_en": { "en": "Screenshots in English", "ar": "لقطات الشاشة بالإنجليزية" },
-  "pr_shots_ar": { "en": "Screenshots in Arabic", "ar": "لقطات الشاشة بالعربية" },
-  "pr_h_trailer": { "en": "Trailer", "ar": "العرض الترويجي" },
-  "pr_trailer_p": { "en": "Half a minute of the real game, narrated in Arabic and English.", "ar": "نصف دقيقة من اللعبة نفسها بتعليق صوتي بالعربية والإنجليزية." },
-  "pr_trailer_en": { "en": "Trailer in English, MP4", "ar": "العرض الترويجي بالإنجليزية، MP4" },
-  "pr_trailer_ar": { "en": "Trailer in Arabic, MP4", "ar": "العرض الترويجي بالعربية، MP4" },
-  "pr_trailer_label": { "en": "The trailer, with sound", "ar": "العرض الترويجي مع الصوت" },
-  "pr_h_credits": { "en": "Credits", "ar": "الشكر والمصادر" },
+  "pr_icon": { "en": "App icon, PNG, 1024 pixels", "ar": "أيقونة التطبيق، ملف PNG بمقاس 1024 بكسل" },
+  "pr_mark": { "en": "Logo mark, SVG", "ar": "شعار اللعبة، ملف SVG" },
+  "pr_h_credits": { "en": "Credits", "ar": "المصادر" },
   "pr_credits": {
-    "en": "Voices, music, sound effects and the trailer’s opening shot were made with ElevenLabs. Fonts are Aref Ruqaa and Readex Pro under the SIL Open Font License, and icons come from Lucide under the ISC licence. The photographs of the pearl trade at Muharraq in 1911 are in the public domain, from Wikimedia Commons.",
-    "ar": "صُنعت الأصوات والموسيقى والمؤثرات الصوتية واللقطة الافتتاحية للعرض الترويجي عبر ElevenLabs، والخطوط هي Aref Ruqaa و Readex Pro برخصة SIL Open Font License، والأيقونات من Lucide برخصة ISC، أما صور تجارة اللؤلؤ في المحرق عام 1911 فهي ملك عام من Wikimedia Commons."
+    "en": "The voices of the callers and the opening shot of the trailer are synthetic. {notices}The notices on GitHub{/notices} say where the voices, the music and the sounds come from.\nThe fonts are Aref Ruqaa and Readex Pro under the SIL Open Font License, and the icons come from Lucide under the ISC License.\nThe photographs of the pearl trade at Muharraq in 1911 are in the public domain, from Wikimedia Commons.",
+    "ar": "أصوات المتصلين واللقطة الأولى من المقطع الدعائي صنعت بالحاسوب، ومصدر الأصوات والموسيقى والمؤثرات مذكور في {notices}صفحة الحقوق على GitHub{/notices}.\nوالخطان هما Aref Ruqaa وReadex Pro برخصة SIL Open Font License، والأيقونات من Lucide برخصة ISC.\nأما صور تجارة اللؤلؤ في المحرق عام 1911 فمن ويكيميديا كومنز ولا حقوق محفوظة عليها."
   },
+  "shot_home": { "en": "The home screen with today’s case file", "ar": "الشاشة الرئيسية وعليها ملف اليوم" },
+  "shot_card": { "en": "A text message waiting to be judged", "ar": "رسالة نصية تنتظر حكمك" },
+  "shot_debrief": { "en": "A scam text with each warning sign marked and explained", "ar": "رسالة احتيال وعلى كل علامة تحذير فيها رقم وتحتها الشرح" },
+  "shot_call": { "en": "An incoming call with its transcript", "ar": "مكالمة واردة مع نصها المكتوب" },
+  "shot_packs": { "en": "The card packs on the home screen", "ar": "حزم البطاقات في الشاشة الرئيسية" },
+  "shot_badges": { "en": "Badges and the level pearl", "ar": "الشارات ولؤلؤة المستوى" },
+  "shot_certificate": { "en": "The certificate with the player’s name on it", "ar": "الشهادة وعليها اسم اللاعب" },
+  "shot_family": { "en": "The home screen in family mode, with larger text", "ar": "الشاشة الرئيسية في وضع العائلة بخط أكبر" },
   "nf_title": { "en": "This link leads nowhere", "ar": "هذا الرابط لا يقود إلى أي مكان" },
-  "nf_p": { "en": "Just like the links in the game.", "ar": "تماماً مثل الروابط في اللعبة." },
-  "nf_btn": { "en": "Back to the home page", "ar": "ارجع إلى الصفحة الرئيسية" },
-  "hero_l1": { "en": "Swipe left", "ar": "اكشف الاحتيال" },
-  "hero_l2": { "en": "on scams", "ar": "بسحبة" },
-  "hw1": { "en": "First, it arrives the way it would on your phone.", "ar": "أولاً تصلك الرسالة كما تصل إلى هاتفك." },
-  "hw2": { "en": "Then you make the call with one swipe.", "ar": "ثمّ تحكم عليها بسحبة واحدة." },
-  "hw3": { "en": "Next, it marks the words that gave it away.", "ar": "فتحدد لك الكلمات التي كشفتها." },
-  "hw4": { "en": "Every right call adds a pearl to the strand.", "ar": "وكل حكم صائب يضيف إلى العقد لؤلؤة." },
-  "k1_alt": { "en": "A text message about a parcel fee, as it arrives", "ar": "رسالة نصية عن رسوم شحنة كما تصل" },
-  "k2_alt": { "en": "The same card swiped left and labelled scam", "ar": "البطاقة نفسها أثناء سحبها يساراً وعليها كلمة احتيال" },
-  "k2_loop_alt": { "en": "The same card swiped towards scam and then towards legit, its label growing as it tilts", "ar": "البطاقة نفسها تُسحب نحو احتيال ثم نحو سليم، وتكبر كلمتها كلما مالت" },
-  "loop_pause": { "en": "Pause the swipe", "ar": "أوقف السحبة" },
-  "loop_play": { "en": "Play the swipe", "ar": "شغّل السحبة" },
-  "k3_alt": { "en": "The same card with the words that gave it away, numbered", "ar": "البطاقة نفسها وقد حُددت الكلمات التي كشفتها بالأرقام" },
-  "k4_alt": { "en": "Today’s case closed on the red cloth, with its strand of pearls", "ar": "ملف اليوم مغلقاً على القماش الأحمر ومعه عقد اللؤلؤ" },
-  "f1_t": { "en": "Texts, chats, emails, calls, pages, QR codes and more.", "ar": "رسائل ومحادثات وبريد ومكالمات وصفحات ورموز QR وغيرها." },
-  "f2_t": { "en": "Answer and hear the caller as the words appear.", "ar": "ترد فتسمع المتصل وكلماته تظهر أمامك." },
-  "f3_t": { "en": "Each warning sign, numbered in reading order.", "ar": "كل علامة تحذير مرقمة بترتيب قراءتها." },
-  "f4_t": { "en": "A journey from first steps to expert, and six packs.", "ar": "مسار من الخطوات الأولى إلى الخبراء وست حزم." },
-  "f5_t": { "en": "A pearl that grows with your level, and 31 badges.", "ar": "لؤلؤة تكبر مع مستواك و31 شارة." },
-  "f6_t": { "en": "Pass one phone around the room.", "ar": "هاتف واحد يتنقل بينكم." },
-  "f7_t": { "en": "Larger text, calmer motion, no timers.", "ar": "خط أكبر وحركة أهدأ ولا مؤقتات." },
-  "f8_t": { "en": "Erase your progress any time in Settings.", "ar": "امسح تقدمك متى شئت من الإعدادات." },
-  "ab_h": { "en": "Learn what careful looks like", "ar": "تعلّم كيف يبدو الحذر" },
-  "ab_h1": { "en": "Why I made it", "ar": "لماذا صنعتها" },
-  "ab_p1": {
-    "en": "Scam messages reach everyone here: a parcel fee, a blocked account, a prize, a caller who sounds official. Warnings ask us to be careful, but careful comes from seeing many examples and learning the small signs.",
-    "ar": "رسائل الاحتيال تصل إلى الجميع هنا، من رسوم شحنة إلى حساب موقوف أو جائزة أو متصل يبدو رسمياً، والتحذيرات تطلب منا الحذر لكن الحذر يأتي من رؤية أمثلة كثيرة ومن تعلّم العلامات الصغيرة."
-  },
-  "ab_h2": { "en": "Free, open and private", "ar": "مجانية ومفتوحة وخاصة" },
-  "ab_p2": {
-    "en": "Every card follows a trick scammers really use, in the Arabian Gulf and around the world, with fictional names and links. The game is free and open source, has no ads and never asks for your data.",
-    "ar": "كل بطاقة تتبع حيلة يستخدمها المحتالون فعلاً في الخليج العربي وحول العالم بأسماء وروابط وهمية، واللعبة مجانية ومفتوحة المصدر وبلا إعلانات ولا تطلب منك أي بيانات."
-  },
-  "ab_btn": { "en": "Send me a scam that fooled you", "ar": "أرسل لي رسالة خدعتك" },
-  "ab_photo_alt": { "en": "A pearl diver in the water beside his boat, holding the rope, at Muharraq in 1911", "ar": "غواص لؤلؤ في الماء بجانب قاربه ممسكاً بالحبل في المحرق عام 1911" },
-  "ab_photo_cap": {
-    "en": "A pearl diver at Muharraq, 1911. The game takes its colours from the pearl trade of the Arabian Gulf.",
-    "ar": "غواص لؤلؤ في المحرق عام 1911، ومن تجارة اللؤلؤ في الخليج العربي أخذت اللعبة ألوانها."
-  },
-  "cta_lead": { "en": "Today’s case", "ar": "ملف اليوم" },
-  "cta_in_en": { "en": "in English", "ar": "بالإنجليزية" },
-  "cta_in_ar": { "en": "in Arabic", "ar": "بالعربية" },
-  "cta_go": { "en": "Open it", "ar": "افتحه" },
-  "cta_lang_label": { "en": "Language", "ar": "اللغة" },
-  "cta_note": { "en": "It opens in your browser, free. The iPhone and Android apps are coming soon.", "ar": "يفتح في متصفحك مجاناً، وتطبيقا آيفون وأندرويد قريباً." },
-  "cta_note_live": { "en": "It opens in your browser, free, and the apps are on the App Store and Google Play.", "ar": "يفتح في متصفحك مجاناً، والتطبيق متاح في App Store و Google Play." },
-  "foot_city": { "en": "Kuwait City", "ar": "مدينة الكويت" },
-  "foot_time": { "en": "Local time", "ar": "التوقيت المحلي" },
-  "foot_credit": {
-    "en": "Photographs of the pearl trade at Muharraq, 1911, public domain, via Wikimedia Commons",
-    "ar": "صور تجارة اللؤلؤ في المحرق عام 1911 من الملك العام عبر ويكيميديا كومنز"
-  },
-  "foot_open": { "en": "Open today’s case", "ar": "افتح ملف اليوم" },
-  "eye_h": { "en": "Tell the real from the fake", "ar": "اعرف الحقيقي من المزيف" },
-  "eye_p": {
-    "en": "In the pearl trade of the Arabian Gulf, merchants judged each pearl by eye before they bought it. The game asks the same of every message: look closely, then decide.",
-    "ar": "في تجارة اللؤلؤ بالخليج العربي كان التاجر يفحص اللؤلؤة بعينه قبل أن يشتريها، واللعبة تطلب منك الشيء نفسه مع كل رسالة، فتتمعن فيها ثمّ تحكم."
-  },
-  "eye_alt": { "en": "Pearlers on their boat at Muharraq in 1911, one rinsing his diving gear in the sea", "ar": "رجال على قارب للغوص في المحرق عام 1911، وأحدهم يغسل عدة الغوص في البحر" },
-  "eye_cap": { "en": "Pearlers working on their diving gear at Muharraq, 1911.", "ar": "رجال يجهزون عدة الغوص في المحرق عام 1911." },
-  "fj_h": { "en": "Chapters, packs and a pearl that grows", "ar": "فصول وحزم ولؤلؤة تكبر" },
-  "fj_t": {
-    "en": "Eight chapters to expert, six packs and 31 badges, and a pearl that grows with your level.",
-    "ar": "ثمانية فصول حتى مستوى الخبراء وست حزم و31 شارة، ولؤلؤة تكبر مع مستواك."
-  },
-  "ff_h": { "en": "Play together, or in family mode", "ar": "العبوا معاً أو بوضع العائلة" },
-  "ff_t": {
-    "en": "Pass one phone around the room, or switch on larger text, calmer motion and no timers.",
-    "ar": "هاتف واحد يتنقل بينكم، أو خط أكبر وحركة أهدأ بلا مؤقتات."
-  },
-  "f8_frag": {
-    "en": "No account, no ads, no tracking. Your progress stays on your device, in the app and in the browser.",
-    "ar": "لا حساب ولا إعلانات ولا تتبع، ويبقى تقدمك على جهازك في التطبيق وفي المتصفح."
-  }
+  "nf_p": { "en": "Just like the links in the game.", "ar": "مثل روابط اللعبة تماما." },
+  "nf_btn": { "en": "Back to the home page", "ar": "ارجع إلى الصفحة الرئيسية" }
 }

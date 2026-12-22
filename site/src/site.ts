@@ -1,5 +1,5 @@
-// Website behaviour: today's case number, entrances, the live checker, the moving swipe, the questions on a phone,
-// the time in Kuwait City and the language choice.
+// Website behaviour: today's case number, the live checker, the moving swipe, the questions on a phone and the
+// language choice.
 import { render, type Lang } from './checker-view';
 import { dayIndex, caseNumber } from '../../app/src/engine/daily';
 
@@ -16,23 +16,11 @@ function stampToday() {
   const loc = lang === 'ar' ? 'ar-KW-u-nu-latn' : 'en-GB';
   const parts = new Intl.DateTimeFormat(loc, { weekday: 'long', day: 'numeric', month: 'long' }).formatToParts(now);
   const get = (t: string) => parts.find((p) => p.type === t)?.value || '';
-  const date = `${get('weekday')} ${get('day')} ${get('month')}`;
+  const date = `${lang === 'ar' ? '،' : ','} ${get('weekday')} ${get('day')} ${get('month')}`;
   for (const el of $$('[data-case-n]')) el.textContent = lang === 'ar' ? `الملف رقم ${n}` : `Case #${n}`;
   // The phone screens that show the case number get today's too, in the line the capture left out.
   for (const el of $$('[data-case-tpl]')) el.textContent = (el.getAttribute('data-case-tpl') || '').replace('{n}', String(n));
   for (const el of $$('[data-case-date]')) el.textContent = date;
-  for (const el of $$('[data-case-sep]')) el.hidden = false;
-}
-
-/* Entrances: each section's parts rise in once, staggered by their --d. */
-function reveals() {
-  const items = $$('.rv');
-  if (!items.length || !('IntersectionObserver' in window) || reduce.matches) return;
-  root.classList.add('rv-ready');
-  const io = new IntersectionObserver((entries) => {
-    for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
-  for (const el of items) io.observe(el);
 }
 
 /* The live checker: the game's own engine, run on whatever is in the box. */
@@ -44,7 +32,7 @@ function checker() {
   const data = $('#sc-examples');
   if (!input || !out) return;
   const examples: string[] = data ? JSON.parse(data.textContent || '[]') : [];
-  const empty = lang === 'ar' ? 'اكتب رسالة أو الصقها لتفحصها.' : 'Type or paste a message to check it.';
+  const empty = input.placeholder;
   let timer = 0;
   let last = '';
   const fit = () => {
@@ -79,16 +67,6 @@ function checker() {
   }
   last = input.value;
   fit();
-}
-
-/* The time in Kuwait City, in the footer, kept to the minute. */
-function clock() {
-  const el = $('[data-clock]');
-  if (!el) return;
-  const fmt = new Intl.DateTimeFormat(lang === 'ar' ? 'ar-KW-u-nu-latn' : 'en-GB', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Kuwait' });
-  const tick = () => { el.textContent = fmt.format(new Date()); };
-  tick();
-  window.setInterval(tick, 20000);
 }
 
 /* The swipe in the second stage plays while it is on screen and rests when it is not. It never starts for a visitor
@@ -145,9 +123,7 @@ function languageChoice() {
 }
 
 stampToday();
-reveals();
 checker();
 loops();
 questions();
-clock();
 languageChoice();

@@ -12,6 +12,10 @@ export const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ESC[c]);
 export const icon = (name: string, cls = 'ico') =>
   `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name] || ''}</svg>`;
 
+/** The website writes Arabic without vowel marks and with و joined to the word after it, so the game's own words are
+ * brought to that here. */
+export const plain = (s: string) => s.replace(/[\u064B-\u0652\u0670]/g, '').replace(/(^|\s)و (?=\w)/g, '$1و');
+
 interface Mark { start: number; end: number; n: number }
 
 const PHONE = /\+\s?\d[\d\s•()]{5,}\d/g;
@@ -129,15 +133,15 @@ export function render(text: string, lang: Lang, empty: string): View {
   const marks: Mark[] = [];
   order.forEach((o, i) => { if (o.at) marks.push({ start: o.at[0], end: o.at[1], n: i + 1 }); });
   const [labelKey, ico] = LEVEL[result.level];
-  const label = S[labelKey][lang];
+  const label = plain(S[labelKey][lang]);
   const tail = marks.length ? marked(marks.length, negatives.length, lang) : '';
-  const sub = negatives.length ? `${count(negatives.length, lang)}${tail ? (tail.startsWith('و') ? ' ' : lang === 'en' ? ', ' : '، ') + tail : ''}` : S.noFlags[lang];
+  const sub = negatives.length ? `${count(negatives.length, lang)}${tail ? (tail.startsWith('و') ? ' ' : lang === 'en' ? ', ' : '، ') + tail : ''}` : plain(S.noFlags[lang]);
   const item = (f: Finding, i: number, kind: 'red' | 'green') =>
-    `<li class="${kind}"><span class="chk-n" aria-hidden="true">${kind === 'red' ? i + 1 : icon('check', 'ico-n')}</span><div><b>${esc(f[lang].title)}</b><p>${esc(f[lang].body)}</p></div></li>`;
+    `<li class="${kind}"><span class="chk-n" aria-hidden="true">${kind === 'red' ? i + 1 : icon('check', 'ico-n')}</span><div><b>${esc(plain(f[lang].title))}</b><p>${esc(plain(f[lang].body))}</p></div></li>`;
   const html = [
     `<div class="chk-head lvl-${result.level}">${icon(ico, 'ico-head')}<div><b>${esc(label)}</b><span>${esc(sub)}</span></div></div>`,
     `<div class="chk-msg" dir="auto">${markedText(input, marks)}</div>`,
-    `<p class="chk-foot">${icon('info', 'ico-foot')}<span>${esc(S.checkerDisclaimer[lang])}</span></p>`,
+    `<p class="chk-foot">${icon('info', 'ico-foot')}<span>${esc(plain(S.checkerDisclaimer[lang]))}</span></p>`,
   ].join('');
   const list = negatives.length || positives.length
     ? `<ol class="chk-list">${negatives.map((f, i) => item(f, i, 'red')).join('')}${positives.map((f, i) => item(f, i, 'green')).join('')}</ol>`

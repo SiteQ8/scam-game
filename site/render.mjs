@@ -23,6 +23,8 @@ export function translator(copy, lang, mailSubject) {
     return s.replace(KEEP_TOGETHER, (m) => m.replace(/ /g, '\u00a0'));
   };
   t.raw = raw;
+  // A text of more than one line is set as so many paragraphs.
+  t.paras = (key, vars) => t(key, vars).split('\n').map((line) => `<p>${line}</p>`).join('\n');
   return t;
 }
 
@@ -72,9 +74,13 @@ function otherHref(ctx) {
   return ctx.lang === 'ar' ? `${ctx.root}${p}` : `${ctx.root}ar/${p}`;
 }
 
-function langSwitch(ctx, cls = '') {
+/** The page about the game, its author and his book. It sits in docs/about/, in Arabic with English in en/, and is not
+ * made by this build. */
+const aboutHref = (ctx) => `${ctx.root}about/${ctx.lang === 'ar' ? '' : 'en/'}`;
+
+function langSwitch(ctx) {
   const other = ctx.lang === 'ar' ? 'en' : 'ar';
-  return `<a class="${cls}" href="${otherHref(ctx)}" hreflang="${other}" lang="${other}" data-lang-switch="${other}" aria-label="${esc(ctx.t.raw('lang_other_label'))}">${esc(ctx.t.raw('lang_other'))}</a>`;
+  return `<a href="${otherHref(ctx)}" hreflang="${other}" lang="${other}" data-lang-switch="${other}" aria-label="${esc(ctx.t.raw('lang_other_label'))}">${esc(ctx.t.raw('lang_other'))}</a>`;
 }
 
 /** Where the site is served: the chosen domain, or the repository's GitHub Pages address until there is one. */
@@ -131,10 +137,10 @@ ${self ? `<meta property="og:url" content="${self}">\n` : ''}<meta name="twitter
 <link rel="preload" href="${root}assets/fonts/readex-pro-${lang === 'ar' ? 'arabic' : 'latin'}-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${root}assets/site.css?v=${ctx.hash.css}">
 ${page === 'home' && lang === 'en' ? `<script src="${root}assets/lang.js?v=${ctx.hash.lang}"></script>\n` : ''}<script type="module" src="${root}assets/site.js?v=${ctx.hash.js}"></script>
-${ctx.jsonld ? `<script type="application/ld+json">${ctx.jsonld}</script>\n` : ''}</head>`;
+${ctx.jsonld ? `<script type="application/ld+json">${ctx.jsonld}</script>\n` : ''}${ctx.guide?.style ?? ''}</head>`;
 }
 
-/** The close of every page: a plain band of two rows. Who made it and where to go, then the time in Kuwait City and the credits. */
+/** The close of every page: a plain band of two rows. Where to go, then what it is and the credits. */
 function footer(ctx) {
   const { t, root, lang } = ctx;
   const pre = lang === 'ar' ? `${root}ar/` : root;
@@ -143,11 +149,11 @@ function footer(ctx) {
   return `<footer class="foot">
   <div class="row">
     <a class="wordmark" href="${pre}"${name ? '' : ` aria-label="${esc(t.raw('home_link'))}"`}>${MARK_SVG()}${name ? `<span>${esc(name)}</span>` : ''}</a>
-    <nav aria-label="${esc(t.raw('nav_label'))}"><a href="${root}play/?lang=${lang}">${t('foot_play')}</a><a href="${pre}privacy/">${t('foot_privacy')}</a><a href="${pre}support/">${t('foot_support')}</a><a href="${pre}press/">${t('foot_press')}</a>${repo}${langSwitch(ctx)}</nav>
+    <nav aria-label="${esc(t.raw('nav_label'))}"><a href="${root}play/?lang=${lang}">${t('foot_play')}</a><a href="${aboutHref(ctx)}">${t('nav_about')}</a><a href="${pre}privacy/">${t('foot_privacy')}</a><a href="${pre}support/">${t('foot_support')}</a><a href="${pre}press/">${t('foot_press')}</a>${repo}${langSwitch(ctx)}</nav>
     <a class="mail" href="mailto:${EMAIL}">${EMAIL}</a>
   </div>
   <div class="row small">
-    <p class="made">${t('foot_what')}<span class="time"><span>${t('foot_city')}</span> <span class="clock"><span class="sr-only">${t('foot_time')}: </span><span data-clock>UTC+3</span></span></span></p>
+    <p>${t('foot_what')}</p>
     <p class="legal"><span>${t('foot_copy')}</span><span>${t('foot_credit')}</span></p>
   </div>
 </footer>`;
@@ -212,7 +218,7 @@ export function homePage(ctx) {
   const frag = fragments(ctx);
   // The question a scam's victim needs comes first, then cost and data; on a phone the rest fold.
   const faqs = [11, 1, 3, 2, 4, 5, 6, 7, 8, 9, 10, 12]
-    .map((i, k) => `<details class="qa rv" style="--d:${k % 2}" open><summary><h3>${t(`q${i}`)}</h3></summary><p>${i === 12 ? t(ctx.storesLive ? 'a12_live' : 'a12_soon') : t(`a${i}`)}</p></details>`)
+    .map((i) => `<details class="qa" open><summary><h3>${t(`q${i}`)}</h3></summary><p>${i === 12 ? t(ctx.storesLive ? 'a12_live' : 'a12_soon') : t(`a${i}`)}</p></details>`)
     .join('\n    ');
   const k2 = ctx.stages?.k2;
   const headline = (tag, attrs) => `<${tag} class="wl-t"${attrs}><span class="ln"><span>${t('hero_l1')}</span></span><span class="ln"><span>${t('hero_l2')}</span></span></${tag}>`;
@@ -227,7 +233,7 @@ ${PEARL_DEFS}
   <div class="below">${headline('p', ' aria-hidden="true"')}
     <div class="deep">
       ${necklace('hero-strand')}
-      <p class="case-line"><b data-case-n>${t('bar_today')}</b><span data-case-sep hidden>${lang === 'ar' ? '، ' : ', '}</span><span data-case-date></span></p>
+      <p class="case-line"><b data-case-n>${t('bar_today')}</b><span data-case-date></span></p>
       <p class="sub">${t('hero_sub')}</p>
       <a class="btn" href="${play}">${t('cta_primary')}</a>
     </div>
@@ -235,14 +241,14 @@ ${PEARL_DEFS}
   ${k2 ? `<figure class="float" aria-hidden="true"><img src="${root}img/${lang}/stage-k2.webp" width="${k2.w}" height="${k2.h}" alt="" decoding="async" fetchpriority="high"></figure>` : ''}
   <header class="bar">
     <a class="wordmark" href="${root}${lang === 'ar' ? 'ar/' : ''}"${brandName(ctx) ? '' : ` aria-label="${esc(t.raw('home_link'))}"`}>${MARK_SVG()}${brandName(ctx) ? `<span>${esc(brandName(ctx))}</span>` : ''}</a>
-    <span class="acts">${langSwitch(ctx, 'lang')}</span>
+    <span class="acts"><a href="${aboutHref(ctx)}">${t('nav_about')}</a><button type="button" data-tour>${t('nav_tour')}</button>${langSwitch(ctx)}</span>
   </header>
 </section>
 
 <section id="check" class="ch f-mist showcase" aria-labelledby="sc-h">
   <div class="ch-head">
-    <h2 id="sc-h" class="rv">${t('hero_check')}</h2>
-    <div class="tries rv" style="--d:1">
+    <h2 id="sc-h">${t('hero_check')}</h2>
+    <div class="tries">
       <p class="hint" id="sc-hint">${t('sc_hint')}</p>
       <div class="examples" role="group" aria-label="${esc(t.raw('sc_try'))}">
         ${ctx.examples.map((e, i) => `<button type="button" data-example="${i}" aria-pressed="${i === 0}">${esc(e.label)}</button>`).join('')}
@@ -264,21 +270,21 @@ ${PEARL_DEFS}
 
 <section id="how" class="how" aria-labelledby="how-h">
   <div class="fld f-sea">
-    <div class="top rv"><h2 id="how-h">${t('how_h2')}</h2><p>${t('how_p')}</p></div>
+    <div class="top"><h2 id="how-h">${t('how_h2')}</h2><p>${t('how_p')}</p></div>
     ${stagePicture(ctx, 'k1', t.raw('k1_alt'))}
-    <p class="clause rv" style="--d:1">${t('hw1')}</p>
+    <p class="clause">${t('hw1')}</p>
   </div>
   <div class="fld f-pearl">
     ${stageLoop(ctx) || stagePicture(ctx, 'k2', t.raw('k2_alt'))}
-    <p class="clause rv" style="--d:1">${t('hw2')}</p>
+    <p class="clause">${t('hw2')}</p>
   </div>
   <div class="fld f-brass">
     ${stagePicture(ctx, 'k3', t.raw('k3_alt'))}
-    <p class="clause rv" style="--d:1">${t('hw3')}</p>
+    <p class="clause">${t('hw3')}</p>
   </div>
   <div class="fld f-sea2">
     ${stagePicture(ctx, 'k4', t.raw('k4_alt'))}
-    <p class="clause rv" style="--d:1">${t('hw4')}</p>
+    <p class="clause">${t('hw4')}</p>
   </div>
 </section>
 
@@ -287,34 +293,34 @@ ${PEARL_DEFS}
     <img src="${root}img/world/pearlers-1911.webp" width="2000" height="1000" alt="${esc(t.raw('eye_alt'))}" loading="lazy" decoding="async">
     <figcaption>${t('eye_cap')}</figcaption>
   </figure>
-  <h2 id="eye-h" class="rv">${t('eye_h')}</h2>
-  <p class="rv" style="--d:1">${t('eye_p')}</p>
+  <h2 id="eye-h">${t('eye_h')}</h2>
+  <p>${t('eye_p')}</p>
 </section>
 
 <section id="features" class="feats f-sea" aria-labelledby="feat-h">
-  <h2 id="feat-h" class="rv">${t('feat_h2')}</h2>
+  <h2 id="feat-h">${t('feat_h2')}</h2>
   <div class="grid">
-    ${TILES.map(([f, h, p], i) => `<article class="tile t-${f} rv" style="--d:${i % 3}">${frag[f]}<div class="cap"><h3>${t(h)}</h3><p>${t(p)}</p></div></article>`).join('\n    ')}
+    ${TILES.map(([f, h, p]) => `<article class="tile t-${f}">${frag[f]}<div class="cap"><h3>${t(h)}</h3><p>${t(p)}</p></div></article>`).join('\n    ')}
   </div>
 </section>
 
 <section id="about" class="about f-mist" aria-labelledby="ab-h">
   <div class="panel">
-    <h2 id="ab-h" class="rv">${t('ab_h')}</h2>
+    <h2 id="ab-h">${t('ab_h')}</h2>
     <figure class="diver">
       <div class="disc"><img src="${root}img/world/pearl-diver-1911.webp" width="1200" height="1200" alt="${esc(t.raw('ab_photo_alt'))}" loading="lazy" decoding="async"></div>
       <figcaption>${t('ab_photo_cap')}</figcaption>
     </figure>
     <div class="blocks">
-      <div class="rv"><h3>${t('ab_h1')}</h3><p>${t('ab_p1')}</p></div>
-      <div class="rv" style="--d:1"><h3>${t('ab_h2')}</h3><p>${t('ab_p2')}</p><p class="sign"><b>${t('sign_name')}</b><span>${t('sign_role')}</span></p></div>
-      <a class="btn rv" style="--d:2" href="mailto:${EMAIL}?subject=${encodeURIComponent(t.raw('mail_subject'))}">${t('ab_btn')}</a>
+      <div><h3>${t('ab_h1')}</h3><p>${t('ab_p1')}</p></div>
+      <div><h3>${t('ab_h2')}</h3><p>${t('ab_p2')}</p><p class="sign"><b>${t('sign_name')}</b><span>${t('sign_role')}</span></p></div>
+      <a class="btn" href="mailto:${EMAIL}?subject=${encodeURIComponent(t.raw('mail_subject'))}">${t('ab_btn')}</a>
     </div>
   </div>
 </section>
 
 <section id="faq" class="faq f-mist" aria-labelledby="faq-h">
-  <h2 id="faq-h" class="rv">${t('faq_h2')}</h2>
+  <h2 id="faq-h">${t('faq_h2')}</h2>
   <div class="qas">
     ${faqs}
   </div>
@@ -322,17 +328,17 @@ ${PEARL_DEFS}
 
 <section class="cta f-cloth" aria-labelledby="cta-h">
   <h2 id="cta-h" class="sr-only">${t('cta_primary')}</h2>
-  <form class="sentence rv" action="${root}play/" method="get">
+  <form class="sentence" action="${root}play/" method="get">
     <span>${t('cta_lead')}</span>
     <select name="lang" aria-label="${esc(t.raw('cta_lang_label'))}"><option value="${lang}" selected>${t(`cta_in_${lang}`)}</option><option value="${otherLang}">${t(`cta_in_${otherLang}`)}</option></select>
     <button type="submit">${t('cta_go')}</button>
   </form>
-  <p class="note rv" style="--d:1">${t(ctx.storesLive ? 'cta_note_live' : 'cta_note')}</p>
-  ${ctx.stores.length ? `<p class="stores rv" style="--d:2">${ctx.stores.map((s) => `<a href="${esc(s.url)}">${esc(s.label)}</a>`).join('')}</p>` : ''}
+  <p class="note">${t(ctx.storesLive ? 'cta_note_live' : 'cta_note')}</p>
+  ${ctx.stores.length ? `<p class="stores">${ctx.stores.map((s) => `<a href="${esc(s.url)}">${esc(s.label)}</a>`).join('')}</p>` : ''}
 </section>
 </main>
 ${footer(ctx)}
-</body>
+${ctx.guide?.words ?? ''}</body>
 </html>
 `;
 }
@@ -345,7 +351,7 @@ ${PEARL_DEFS}
 <a class="skip" href="#main">${t('skip')}</a>
 <header class="bar page-bar">
   ${wordmark(ctx)}
-  <span class="acts"><a class="home" href="${root}${lang === 'ar' ? 'ar/' : ''}">${t('home_link')}</a>${langSwitch(ctx, 'lang')}</span>
+  <span class="acts"><a href="${root}${lang === 'ar' ? 'ar/' : ''}">${t('home_link')}</a>${langSwitch(ctx)}</span>
 </header>
 <main id="main" class="doc">
 ${body}
@@ -358,7 +364,7 @@ ${footer(ctx)}
 
 export function privacyPage(ctx) {
   const { t } = ctx;
-  const sections = [1, 2, 3, 4, 5, 6, 7].map((i) => `<h2>${t(`pv_h${i}`)}</h2>\n<p>${t(`pv_p${i}`)}</p>`).join('\n');
+  const sections = [1, 2, 3, 4, 5, 6, 7].map((i) => `<h2>${t(`pv_h${i}`)}</h2>\n${t.paras(`pv_p${i}`)}`).join('\n');
   return simplePage(ctx, {
     title: t.raw('pv_title'), desc: t.raw('pv_desc'), page: 'privacy',
     body: `<h1>${t('pv_title')}</h1>\n<p class="updated">${t('pv_updated')}</p>\n<p class="lead">${t('pv_lead')}</p>\n${sections}`,
@@ -376,7 +382,7 @@ export function supportPage(ctx) {
 <h2>${t('su_h2')}</h2>
 <p>${t('su_p2')}</p>
 <h2>${t('su_h3')}</h2>
-<ul class="fixes">${[1, 2, 3, 4, 5].map((i) => `<li>${t(`su_f${i}`)}</li>`).join('')}</ul>
+<ul>${[1, 2, 3, 4, 5].map((i) => `<li>${t(`su_f${i}`)}</li>`).join('')}</ul>
 <h2>${t('su_h4')}</h2>
 <p>${t('su_p4')}</p>`,
   });
@@ -396,8 +402,8 @@ export function pressPage(ctx) {
 ${name ? fact('pr_k_name', esc(name)) : ''}${fact('pr_k_dev', t('pr_v_dev'))}${fact('pr_k_platforms', t(ctx.storesLive ? 'pr_v_platforms' : 'pr_v_platforms_soon'))}${fact('pr_k_langs', t('pr_v_langs'))}${fact('pr_k_price', t('pr_v_price'))}${fact('pr_k_content', t('pr_v_content', { cards: ctx.cardCount }))}${fact('pr_k_privacy', t('pr_v_privacy'))}${fact('pr_k_contact', `<a href="mailto:${EMAIL}">${EMAIL}</a>`)}
 </dl>
 <h2>${t('pr_h_about')}</h2>
-<p>${t('pr_about_1')}</p>
-<p>${t('pr_about_2')}</p>
+${t.paras('pr_about_1')}
+${t.paras('pr_about_2')}
 ${ctx.trailer ? `<h2>${t('pr_h_trailer')}</h2>
 <p>${t('pr_trailer_p')}</p>
 <video class="trailer" controls preload="none" playsinline width="540" height="960" poster="${root}media/poster-${lang}.webp" aria-label="${esc(t.raw('pr_trailer_label'))}"><source src="${root}media/trailer-${lang}.mp4" type="video/mp4"></video>
@@ -412,7 +418,7 @@ ${ctx.trailer ? `<h2>${t('pr_h_trailer')}</h2>
 </ul>
 <div class="shots">${shots}</div>
 <h2>${t('pr_h_credits')}</h2>
-<p>${t('pr_credits')}</p>`,
+${t.paras('pr_credits').replace(/\{notices\}(.*?)\{\/notices\}/, (_, words) => `<a href="https://github.com/${esc(ctx.brand.repo)}/blob/main/THIRD_PARTY_NOTICES.md">${words}</a>`)}`,
   });
 }
 
