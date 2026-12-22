@@ -1027,7 +1027,8 @@ button.tile:active { transform: scale(0.97); background: var(--desk-3); }
 @media (min-width: 720px) {
   :root { --gutter: 28px; }
   .scroll > .wrap, .home-wrap { max-width: 560px; margin-inline: auto; }
-  .stage { max-width: 480px; margin-inline: auto; width: calc(100% - 56px); }
+  .stage, .play-body > .context { max-width: 480px; margin-inline: auto; width: calc(100% - 56px); }
+  .bottom-bar { max-width: calc(560px + 2 * var(--gutter)); margin-inline: auto; width: 100%; }
   .verdicts { max-width: 520px; margin-inline: auto; width: 100%; }
   .sheet { max-width: 560px; margin-inline: auto; }
   .play-top { max-width: 640px; margin-inline: auto; width: 100%; }

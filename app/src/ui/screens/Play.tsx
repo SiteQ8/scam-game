@@ -15,6 +15,7 @@ import { levelFor } from '../../engine/levels';
 import { Medal, LevelPearl } from '../components/Medal';
 import { CardView } from '../cards/CardView';
 import { SwipeCard, type SwipeApi } from '../components/SwipeCard';
+import { placeCard } from '../stage';
 import { Debrief, SignalList } from '../components/Debrief';
 import { Icon } from '../components/Icon';
 import { Confirm, Pearls, Strand, announce, toast } from '../components/common';
@@ -84,6 +85,7 @@ export function Play({ route }: { route: PlayRoute }) {
   const startXp = useRef(progress.value.xp);
   const stageRef = useRef<HTMLDivElement>(null);
   const [offset, setOffset] = useState(0);
+  const [hintFits, setHintFits] = useState(true);
   const showHint = useRef(progress.value.judged < 4 && mode !== 'rush');
 
   const card = deck[Math.min(idx, deck.length - 1)];
@@ -100,7 +102,9 @@ export function Play({ route }: { route: PlayRoute }) {
     const measure = () => {
       const el = stage.querySelector('.msg') as HTMLElement | null;
       if (!el) return;
-      setOffset(phase === 'debrief' ? 0 : Math.max(0, (stage.clientHeight - el.offsetHeight) / 2 - 8));
+      const place = placeCard(stage.clientHeight, el.offsetHeight);
+      setOffset(phase === 'debrief' ? 0 : place.offset);
+      setHintFits(place.hint);
     };
     measure();
     const ro = new ResizeObserver(measure);
@@ -299,7 +303,7 @@ export function Play({ route }: { route: PlayRoute }) {
             <CardView card={card} lang={L} mode={debriefing ? 'debrief' : 'play'} active={active} marksOn={marksOn} scrollRef={cardScroll} />
             {flash && <div class={`flash ${flash}`} />}
           </SwipeCard>
-          {showHint.current && phase === 'judge' && (
+          {showHint.current && hintFits && phase === 'judge' && (
             <div class="swipe-hint" aria-hidden="true"><span class="l"><Icon name="arrow-left" /></span><span>{t('swipeHint')}</span><span class="r"><Icon name="arrow-right" /></span></div>
           )}
         </div>
