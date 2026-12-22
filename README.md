@@ -199,7 +199,7 @@ Did a message fool you or someone you know? Send it to [site@hotmail.com](mailto
 
 Scam Detective is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The game asks players to send in the messages that fooled them. These show which tricks are going round now, and the chapter’s examples are checked against them. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The game asks players to send in the messages that fooled them. These show which tricks are going round now, and which of them belong in the chapter. It adds:
 
 - The parcel scam as it arrives in a text, in a call and in a QR code (chapter 2, Threat Actors and Landmark Incidents)
 - Calls from people who say they are the fraud team of a bank, with their transcripts (chapter 17, Financial Services Security)
@@ -222,12 +222,12 @@ The [About page](https://siteq8.github.io/scam-game/about/en/) shows where each 
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-تطلب اللعبة ممن خدعته رسالة أن يرسلها، وهذه الرسائل تبين أي الحيل تنتشر الآن، فتراجع عليها أمثلة الفصل.
+تطلب اللعبة ممن خدعته رسالة أن يرسلها، فيعرف المؤلف أي الحيل تنتشر الآن ويختار منها أمثلة الفصل.
 
 - احتيال الشحنات كما يصل في رسالة نصية وفي مكالمة وفي رمز QR (الفصل 2، التهديدات والمهاجمون)
 - التفاصيل التي تطمئن الناس ولا تثبت شيئا، كالقفل وعلامة التوثيق واسم المرسل المألوف (الفصل 17، العنصر البشري والتوعية الأمنية)
 - رسائل سليمة بين رسائل الاحتيال، لأن من يشك في كل شيء يخطئ أيضا (الفصل 17، العنصر البشري والتوعية الأمنية)
-- مكالمات من يدعي أنه من قسم مكافحة الاحتيال في البنك، ومعها نصها (الفصل 17، العنصر البشري والتوعية الأمنية)
+- نصوص مكالمات من يدعي أنه من قسم مكافحة الاحتيال في البنك (الفصل 17، العنصر البشري والتوعية الأمنية)
 
 في [صفحة عن الأداة](https://siteq8.github.io/scam-game/about/) موضع كل إضافة من فصول الكتاب.
 

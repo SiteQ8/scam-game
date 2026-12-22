@@ -291,7 +291,7 @@ svg.defs { position: absolute; width: 0; height: 0; overflow: hidden; }
 .feats .tile { display: flex; flex-direction: column; gap: 40px; padding: 28px; background: var(--sea-2); color: var(--on-sea); }
 .tile .cap { margin-top: auto; }
 .tile .cap h3 { font: 600 var(--s) / 1.3 var(--text); }
-.tile .cap p { margin-top: 4px; font-size: var(--xs); line-height: 1.45; color: var(--on-sea-2); }
+.tile .cap p { min-height: 2.9em; margin-top: 4px; font-size: var(--xs); line-height: 1.45; color: var(--on-sea-2); }
 /* Every moment is set at the same size, so the six read as one game. */
 .fr { font-size: 18px; line-height: 1.45; }
 .fr .ico { width: 1.15em; height: 1.15em; flex: none; }
@@ -465,6 +465,7 @@ svg.defs { position: absolute; width: 0; height: 0; overflow: hidden; }
   .fld .card.loop { margin-top: calc(32px + var(--cw) / var(--fw) * var(--ar) * var(--fy) * -1); margin-inline-start: calc(var(--cw) / var(--fw) * var(--fx) * -1); margin-bottom: 52px; }
 
   .feats .tile { min-height: 0; gap: 28px; padding: 24px 20px; }
+  .tile .cap p { min-height: 0; }
 
   .about { padding: 6px; }
   .about .panel { display: flex; flex-direction: column; padding: 64px 18px 36px; }

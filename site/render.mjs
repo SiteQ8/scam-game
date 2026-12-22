@@ -408,8 +408,7 @@ ${ctx.trailer ? `<h2>${t('pr_h_trailer')}</h2>
 <p>${t('pr_trailer_p')}</p>
 <video class="trailer" controls preload="none" playsinline width="540" height="960" poster="${root}media/poster-${lang}.webp" aria-label="${esc(t.raw('pr_trailer_label'))}"><source src="${root}media/trailer-${lang}.mp4" type="video/mp4"></video>
 <ul class="downloads">
-<li><a href="${root}media/trailer-en.mp4" download>${t('pr_trailer_en')}</a></li>
-<li><a href="${root}media/trailer-ar.mp4" download>${t('pr_trailer_ar')}</a></li>
+${(lang === 'ar' ? ['ar', 'en'] : ['en', 'ar']).map((l) => `<li><a href="${root}media/trailer-${l}.mp4" download>${t(`pr_trailer_${l}`)}</a></li>`).join('\n')}
 </ul>` : ''}
 <h2>${t('pr_h_assets')}</h2>
 <ul class="downloads">
