@@ -236,6 +236,6 @@ The [About page](https://siteq8.github.io/scam-game/about/en/) shows where each 
 </div>
 <!-- /about -->
 
-## License
+## Licence
 
 MIT, © 2026 Ali AlEnezi. See [LICENSE](LICENSE). The fonts, the icons, the libraries and the sounds keep their own terms, which [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) lists with their copyright lines.

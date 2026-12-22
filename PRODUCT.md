@@ -16,16 +16,16 @@ A swipe game that trains the eye to spot scams. Each card is a realistic message
 
 ## Positioning
 
-Real looking cards in nine channels (text, notification, chat, email, call, web page, QR code, social, marketplace) with voiced calls, a debrief that marks and numbers every sign and every trap, a daily case shared by everyone, and an offline message checker. Bilingual Arabic and English, with Gulf and global examples. Free, no ads, no account, never connects to the internet, with its code on GitHub.
+Realistic cards in nine channels (text, notification, chat, email, call, web page, QR code, social, marketplace) with voiced calls, a debrief that marks and numbers every sign and every trap, a daily case shared by everyone, and an offline message checker. Bilingual Arabic and English, with Gulf and global examples. Free, no ads, no account, never connects to the internet, with its code on GitHub.
 
 ## Operating Context
 
-Played in short sessions: the daily case of ten cards, a journey of eight chapters, a 60 second rush, a flag hunt, party mode on one phone, and a checker for messages the player actually received. Families compare the spoiler free strand of pearls they share.
+Played in short sessions: the daily case of ten cards, a journey of eight chapters, a 60 second rush, a flag hunt, party mode on one phone, and a checker for messages the player actually received. Families compare the spoiler-free strand of pearls they share.
 
 ## Capabilities and Constraints
 
 - Every name, number and link on the cards is fictional; links lead nowhere and QR codes only state that they are a training example. No real brands. Legit cards use only official government domains or example.com.
-- Arabic is natural Arabic, never a literal translation; a period ends a sentence and never sits in the middle of one. No dashes in any language.
+- The Arabic and the English of a card are written apart, and neither is a translation of the other.
 - The app never makes a network request (CSP enforced). Progress is stored on the device only.
 - The name is Scam Detective, محقق الاحتيال in Arabic. `brand.json` holds it with the web address.
 
