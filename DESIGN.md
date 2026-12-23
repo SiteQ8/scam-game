@@ -10,7 +10,7 @@ colors:
   cloth-lit: "#94202f"
   cloth-deep: "#5c0e1a"
   on-cloth: "#fbeee9"
-  on-cloth-2: "#f2cdc6"
+  on-cloth-2: "#e6d9c8"
   brass-on-cloth: "#f0d394"
   # Night sea, the default theme
   night-sea: "#0d1d22"
@@ -26,7 +26,7 @@ colors:
   night-line-2: "rgba(201, 164, 92, 0.3)"
   night-seat: "rgba(226, 194, 127, 0.62)"
   night-thread: "rgba(201, 164, 92, 0.5)"
-  night-scam-text: "#ff8a80"
+  night-scam-text: "#f4a259"
   night-legit-text: "#6fd8ad"
   # Pearl day, the daylight theme
   day-mist: "#e7edec"
@@ -46,16 +46,16 @@ colors:
   day-legit-text: "#10704c"
   day-paper: "#ffffff"
   # Verdicts: meaning only
-  scam: "#e5584f"
+  scam: "#c73a32"
   legit: "#3dbb8c"
-  on-scam: "#2a0806"
+  on-scam: "#ffffff"
   on-legit: "#03251a"
   scam-ink: "#c73a32"
   legit-ink: "#16815a"
   trap-ink: "#8e6a28"
-  mark-scam: "rgba(229, 88, 79, 0.28)"
-  mark-legit: "rgba(61, 187, 140, 0.27)"
-  mark-trap: "rgba(201, 164, 92, 0.34)"
+  mark-scam: "#c73a32"
+  mark-legit: "#16815a"
+  mark-trap: "#8e6a28"
   # The phone's own inks, for message cards
   paper: "#fbfaf7"
   paper-2: "#f0eee9"
@@ -322,15 +322,15 @@ The website is a second surface in the same world. It keeps the sea, the cloth, 
 
 ## Colors
 
-Four materials and three meanings: the night sea, the merchant's red cloth, brass and nacre, plus coral for a scam, green for legit and a deeper gold for a trap.
+Four materials and three meanings: the night sea, the merchant's red cloth, brass and nacre, plus red for a scam, green for legit and a deeper gold for a trap.
 
 ### Primary
-- **Nacre Pearl** (#f5efe4): the primary action at night and always on the cloth, the case title on the cloth, the switch thumb. Its ink is **Cloth Ink on Pearl** (#3a0d16). A drawn pearl is never this flat colour: it is the lustre gradient, a white highlight at the upper left, a faint rose glint at the lower right, and nacre falling from #fbf7f0 through #f1e8da and #ddd1bf to #b4a58e at the rim.
+- **Nacre Pearl** (#f5efe4): the primary action at night and always on the cloth, the case title on the cloth, the switch thumb. Its ink is **Cloth Ink on Pearl** (#3a0d16). A drawn pearl is never this flat colour: it is the lustre gradient, a white highlight at the upper left, a faint sand glint at the lower right, and nacre falling from #fbf7f0 through #f1e8da and #ddd1bf to #b4a58e at the rim.
 - **Nacre Shadow Ink** (#3a2c18): checks, numbers and icons drawn on a pearl, as on the right-call ring in the debrief, a passed journey stop, an earned medal and the numbered steps in the checker.
 
 ### Secondary
 - **Merchant's Cloth** (#7c1424): the one committed field (the day's case, the finished case and the certificate), lit from the top corner at the reading end, from **Cloth Lit Corner** (#94202f) through the cloth at 52% to **Cloth Deep Fold** (#5c0e1a). Smaller than a field, it grounds only the mark and the icon of a certificate ready to claim.
-- **Cloth Paper Ink** (#fbeee9) and **Cloth Blush Ink** (#f2cdc6): text and secondary text on the cloth.
+- **Cloth Paper Ink** (#fbeee9) and **Cloth Sand Ink** (#e6d9c8): text and secondary text on the cloth.
 - **Brass on Cloth** (#f0d394): brass ink on the cloth. Seats and threads brighten there (rgba(234, 205, 140, 0.85) and rgba(226, 194, 127, 0.72)), and empty seats sit in wells of rgba(40, 4, 10, 0.32).
 
 ### Tertiary
@@ -348,10 +348,10 @@ Four materials and three meanings: the night sea, the merchant's red cloth, bras
 - **Sea Ink Hairline** (rgba(16, 37, 43, 0.12)) and **Sea Ink Hairline Strong** (rgba(16, 37, 43, 0.22)): rings and dividers by day. Message card paper turns pure white (#ffffff) by day.
 
 ### Verdict
-- **Scam Coral** (#e5584f) and **Legit Green** (#3dbb8c): fills for the verdict discs, the stamps, the rush flash and a timer running low. Their inks are **Coral Shadow Ink** (#2a0806) and **Green Shadow Ink** (#03251a).
-- Coral and green as text: #ff8a80 and #6fd8ad at night, #b3322b and #10704c by day.
+- **Scam Red** (#c73a32) and **Legit Green** (#3dbb8c): fills for the verdict discs, the stamps, the rush flash and a timer running low. Their inks are white and **Green Shadow Ink** (#03251a).
+- The two verdicts as text: an amber #f4a259 and #6fd8ad at night, #b3322b and #10704c by day.
 - **Scam Number Red** (#c73a32), **Legit Number Green** (#16815a) and **Trap Gold** (#8e6a28): the discs that number the signs, always with white numerals.
-- **Scam, Legit and Trap Highlights** (rgba(229, 88, 79, 0.28), rgba(61, 187, 140, 0.27) and rgba(201, 164, 92, 0.34)): the fill that marks the words on a card.
+- The words on a card are marked by a line of 3px under them in the same three inks, whole for a scam or a legit sign and broken for a trap. No tint lies behind the words, so nothing on a card turns pink.
 
 ### Phone Inks
 Message cards keep the phone's own inks in both themes: **Phone Paper** (#fbfaf7) with #f0eee9 and #e4e1da for banners, wells and rules; **Phone Ink** (#141820) with #545d6b and #737b88; **Link Blue** (#1f5fd1); **Received Bubble** (#e9e7e1) and **Sent Bubble** (#2b6be6) with white text.
@@ -362,7 +362,7 @@ The site's fields take the app's own values: sea (#0d1d22), sea 2 (#1a343b), mis
 ### Named Rules
 **The One Cloth Rule.** An app screen holds at most one red cloth field: the day's case on Home, the finished case on results, the ground of the certificate. Smaller than a field, the cloth only ever grounds the mark and the icon of a certificate ready to claim.
 
-**The Meaning-Only Rule.** Coral means scam or harm (a scam, a destructive action, time running out, the topic that fools the player most) and green means legit or safe; neither is ever decoration. A trap that only looks alarming is marked in Trap Gold, the one place brass carries a verdict, and the cloth's wine red never stands in for one.
+**The Meaning-Only Rule.** Red means scam or harm (a scam, a destructive action, time running out, the topic that fools the player most) and green means legit or safe; neither is ever decoration. A trap that only looks alarming is marked in Trap Gold, the one place brass carries a verdict, and the cloth's wine red never stands in for one.
 
 **The Brass Seat Rule.** Seats, threads and the rings that hold pearls are brass in both themes. At night the container hairlines are brass as well; by day they turn to sea ink.
 
@@ -449,9 +449,9 @@ On the website the fields are square-edged and full-bleed, buttons are full pill
 - **Shape:** gently rounded (14px), full width by default, at least 52px tall (60px for the next-card button at the foot of Play and in family mode).
 - **Primary:** Nacre Pearl with its cloth ink, Readex Pro 600 at 1.02rem, 22px side padding and a 10px gap to an arrow that flips for Arabic. On the cloth it is always pearl; off the cloth by day it turns to Sea Ink with pearl text.
 - **Hover / Focus:** hover exists only for a fine pointer: the primary mixes in 12% white, and on the cloth it goes to pure white. Every press scales to 0.97 over 140ms. Focus is a 2px ring 3px out in Lamp Brass (Burnished Brass Ink by day, pearl on the cloth). A disabled button drops to 45% opacity.
-- **Secondary / Ghost / Danger:** secondary is Night Sea Well with the text colour, one step up on hover; ghost is Lamp Brass text, 44px tall, with a well fill on hover; danger is coral at 16% with coral text.
+- **Secondary / Ghost / Danger:** secondary is Night Sea Well with the text colour, one step up on hover; ghost is Lamp Brass text, 44px tall, with a well fill on hover; danger is Scam Red at 16% with the scam text colour.
 - **Icon buttons:** 44px squares with 14px corners in the secondary text colour, pressing to 0.94 with a well fill.
-- **Verdict buttons:** two equal 64px buttons on Night Sea Surface with a strong hairline ring and 16px corners, Readex Pro 700 at 1.12rem in the verdict's text colour, each led by a 32px disc in Scam Coral or Legit Green holding an x or a check at a 3px stroke. They press to 0.96 and grow to 76px in family mode.
+- **Verdict buttons:** two equal 64px buttons on Night Sea Surface with a strong hairline ring and 16px corners, Readex Pro 700 at 1.12rem in the verdict's text colour, each led by a 32px disc in Scam Red or Legit Green holding an x or a check at a 3px stroke. They press to 0.96 and grow to 76px in family mode.
 
 ### Chips
 - **Style:** 32px pills on Night Sea Well, Readex Pro 500 at 0.85rem in secondary text with a 16px icon.
@@ -461,7 +461,7 @@ On the website the fields are square-edged and full-bleed, buttons are full pill
 - **Corner Style:** 16px.
 - **Background:** Night Sea Surface on the night ground, Sea Mist Surface by day.
 - **Shadow Strategy:** none; containers stay flat (see Elevation & Depth).
-- **Border:** a 1px inset hairline ring. Tinted variants change its colour: celebrations and the lesson take brass at 12% with the strong ring, the weakest topic takes coral at 11% with a coral ring at 30%, and a certificate ready to claim takes brass at 13% with a 1.5px brass ring.
+- **Border:** a 1px inset hairline ring. Tinted variants change its colour: celebrations and the lesson take brass at 12% with the strong ring, the weakest topic takes Scam Red at 11% with a ring of it at 30%, and a certificate ready to claim takes brass at 13% with a 1.5px brass ring.
 - **Internal Padding:** 14px in tiles, mode rows and celebrations; 16px at the sides of panel rows and in the tip card; 18px in the level card.
 - Settings panels hold rows at least 56px tall, divided by 1px hairlines and each led by a 22px brass icon. Mode rows lead with a 46px icon well holding a Lamp Brass icon and press to 0.985.
 
@@ -474,7 +474,7 @@ On the website the fields are square-edged and full-bleed, buttons are full pill
 ### Navigation
 - **Home head:** the 36px mark and the wordmark in Aref Ruqaa at 1.5rem, the streak chip, the settings icon button.
 - **Top bar:** at least 56px tall, a back or close icon button at the start, the title centred in Aref Ruqaa at 1.32rem and a 44px spacer to balance the end.
-- **Play bar:** close, the live strand on 20px seats in the middle, then the score or a spacer. In rush the strand gives way to an 8px Lamp Brass timer bar that turns coral in the last ten seconds.
+- **Play bar:** close, the live strand on 20px seats in the middle, then the score or a spacer. In rush the strand gives way to an 8px Lamp Brass timer bar that turns Scam Red in the last ten seconds.
 - **Movement:** screens slide 28px along the reading direction over 300ms and 20px back over 260ms; the first screen rises 6px out of the launch screen in 280ms.
 
 ### Icons
@@ -541,7 +541,7 @@ Drawn on the device at 1080 by 1350: the cloth (from #9a2333 through the cloth t
 
 ### Don't:
 - **Don't** track a case with a progress bar, a running points counter or a row of green and red squares: the strand is the progress. A bar only ever counts time, as in rush and the flag hunt.
-- **Don't** use coral or green as decoration, and never let the cloth's red stand for a verdict.
+- **Don't** use red or green as decoration, and never let the cloth's red stand for a verdict.
 - **Don't** let a strand show lustre it has not earned: a wrong call is always a dull bead and a waiting seat always an empty ring.
 - **Don't** give tiles, rows or buttons a drop shadow, or put a hairline ring under the lift.
 - **Don't** set a message card's own words in the game's faces or lay the world's colours on the card itself; only the debrief's marks, numbers and stamps sit on it.

@@ -15,7 +15,7 @@ export const TEXT = "'Readex Pro', sans-serif";
 /** The colours, as on the website (site/assets/site.css). */
 export const C = {
   sea: '#0d1d22', sea2: '#1a343b', mist: '#e7edec', cloth: '#7c1424', brass: '#c9a45c', pearl: '#f1f0ed',
-  onSea: '#f1f0ed', onSea2: '#b8c4c2', onMist: '#10252b', onMist2: '#3d5358', onCloth: '#fbeee9', onCloth2: '#f2cdc6',
+  onSea: '#f1f0ed', onSea2: '#b8c4c2', onMist: '#10252b', onMist2: '#3d5358', onCloth: '#fbeee9', onCloth2: '#e6d9c8',
   onBrass: '#231807', onBrass2: '#4a3812', phone: '#060b0d',
 };
 

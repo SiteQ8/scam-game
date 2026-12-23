@@ -1,30 +1,16 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
-    <img src="docs/about/logo.svg" height="84" alt="Scam Detective">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="docs/about/mark.svg" width="36" height="36" alt="" align="center"> Scam Detective
 
-# Scam Detective
+<!-- film -->
+![Ten seconds of the game: a salary alert is swiped to the right because it is genuine, then a page that claims to have found five viruses is swiped to the left, and three red marks show what gave it away](docs/about/flow-en.gif)
+
+Scam or genuine? Test your eye.
+
+**[Open it](https://siteq8.github.io/scam-game/)** | [How it works](https://siteq8.github.io/scam-game/about/en/) | [بالعربية](#محقق-الاحتيال)
+<!-- /film -->
 
 A free game in Arabic and English that teaches people to spot scams. It shows texts, calls, emails, chats, web pages and QR codes like the ones people receive. You swipe left for a scam and right for a genuine message, and then the game marks the words that gave it away.
 
-**[Play it in your browser](https://siteq8.github.io/scam-game/play/)** or read about it on [the website](https://siteq8.github.io/scam-game/). The iPhone and Android apps are coming soon. This page is also [in Arabic](#arabic).
-
-<table>
-  <tr>
-    <td><img src="docs/img/en/card.webp" width="240" alt="A text message waiting to be judged"></td>
-    <td><img src="docs/img/en/debrief.webp" width="240" alt="A scam text with each warning sign marked and explained"></td>
-    <td><img src="docs/img/en/call.webp" width="240" alt="An incoming call with its transcript"></td>
-  </tr>
-  <tr>
-    <td align="center">Swipe to judge</td>
-    <td align="center">Every sign, marked</td>
-    <td align="center">Calls you can hear</td>
-  </tr>
-</table>
+**[Play it in your browser](https://siteq8.github.io/scam-game/play/)**. The iPhone and Android apps are coming soon.
 
 ## How it plays
 
@@ -119,6 +105,7 @@ Write `.github/release-notes/vX.Y.Z.md`, set the same version in `package.json` 
 | `scripts/` | The card checks and the builds of the cards, the fonts, the icons and the website. |
 | `site/` | The source of the website: its words in both languages, templates, styles and pictures. |
 | `docs/` | The built website with the game in `docs/play/`. Change `site/` and build, not this folder. |
+| `docs/about/` | The page that explains the game, with its film. It is written by hand, and the build leaves it as it is. |
 | `android/`, `ios/` | The Capacitor projects. |
 | `store/` | The App Store and Google Play listings, with their screenshots and trailer. |
 | `tests/` | The tests. |
@@ -131,24 +118,19 @@ Did a message fool you or someone you know? Send it to [site@hotmail.com](mailto
 
 <div dir="rtl" lang="ar">
 
-## <a name="arabic"></a>محقق الاحتيال
+## محقق الاحتيال
+
+<!-- film-ar -->
+![عشر ثوان من اللعبة: إشعار الراتب يسحب إلى اليمين لأنه سليم، ثم صفحة تقول إن في الجهاز خمسة فيروسات تسحب إلى اليسار، فتظهر عليها ثلاث علامات حمراء كشفت الاحتيال](docs/about/flow.gif)
+
+احتيال أم رسالة حقيقية؟ اختبر نفسك.
+
+**[افتحها](https://siteq8.github.io/scam-game/)** | [شرحها](https://siteq8.github.io/scam-game/about/)
+<!-- /film-ar -->
 
 لعبة مجانية بالعربية والإنجليزية تدرب الناس على كشف الاحتيال، وتعرض رسائل ومكالمات وبريدا ومحادثات وصفحات ورموز QR كالتي تصل إليهم، فتسحب البطاقة إلى اليسار إن رأيتها احتيالا وإلى اليمين إن رأيتها سليمة، ثم تحدد لك اللعبة الكلمات التي كشفتها.
 
-**[العبها في متصفحك](https://siteq8.github.io/scam-game/play/?lang=ar)** أو اقرأ عنها في [الموقع](https://siteq8.github.io/scam-game/ar/)، وتطبيقا آيفون وأندرويد قريبا.
-
-<table>
-  <tr>
-    <td><img src="docs/img/ar/card.webp" width="240" alt="رسالة نصية تنتظر حكمك"></td>
-    <td><img src="docs/img/ar/debrief.webp" width="240" alt="رسالة احتيال وعلى كل علامة تحذير فيها رقم وتحتها الشرح"></td>
-    <td><img src="docs/img/ar/call.webp" width="240" alt="مكالمة واردة مع نصها المكتوب"></td>
-  </tr>
-  <tr>
-    <td align="center">اسحب لتحكم</td>
-    <td align="center">كل علامة واضحة</td>
-    <td align="center">مكالمات تسمعها</td>
-  </tr>
-</table>
+**[العبها في متصفحك](https://siteq8.github.io/scam-game/play/?lang=ar)**، وتطبيقا آيفون وأندرويد قريبا.
 
 ### طريقة اللعب
 
@@ -193,43 +175,25 @@ Did a message fool you or someone you know? Send it to [site@hotmail.com](mailto
 </div>
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-Scam Detective is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+What the cards show goes into my textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The details that reassure people and prove nothing are in the chapter on people and culture, the calls from a false fraud team in the one on financial services, and the parcel scam in the one on attackers.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The game asks players to send in the messages that fooled them. These show which tricks are going round now, and which of them belong in the chapter. It adds:
-
-- The parcel scam as it arrives in a text, in a call and in a QR code (chapter 2, Threat Actors and Landmark Incidents)
-- Calls from people who say they are the fraud team of a bank, with their transcripts (chapter 17, Financial Services Security)
-- The details that reassure people and prove nothing, such as a padlock, a verified badge or a familiar sender name (chapter 21, People, Culture and Workforce)
-- Genuine messages among the scams, because doubting everything is a mistake too (chapter 21, People, Culture and Workforce)
-
-The [About page](https://siteq8.github.io/scam-game/about/en/) shows where each of these lands in the book.
+Scam Detective is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## في كتابي
 
-<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-لعبة مجانية لكل من يحمل هاتفا، تعرض عليه رسائل ومكالمات كالتي تصله كل يوم ليحكم على كل منها، ثم تبين له ما كان يكشف المحتال.
+ما تكشفه البطاقات يدخل كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/)، فالتفاصيل التي تطمئن الناس ولا تثبت شيئا ومكالمات من يدعي أنه من البنك في فصل العنصر البشري والتوعية الأمنية، واحتيال الشحنات في فصل التهديدات والمهاجمون.
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
-
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
-
-تطلب اللعبة ممن خدعته رسالة أن يرسلها، فيعرف المؤلف أي الحيل تنتشر الآن ويختار منها أمثلة الفصل.
-
-- احتيال الشحنات كما يصل في رسالة نصية وفي مكالمة وفي رمز QR (الفصل 2، التهديدات والمهاجمون)
-- التفاصيل التي تطمئن الناس ولا تثبت شيئا، كالقفل وعلامة التوثيق واسم المرسل المألوف (الفصل 17، العنصر البشري والتوعية الأمنية)
-- رسائل سليمة بين رسائل الاحتيال، لأن من يشك في كل شيء يخطئ أيضا (الفصل 17، العنصر البشري والتوعية الأمنية)
-- نصوص مكالمات من يدعي أنه من قسم مكافحة الاحتيال في البنك (الفصل 17، العنصر البشري والتوعية الأمنية)
-
-في [صفحة عن الأداة](https://siteq8.github.io/scam-game/about/) موضع كل إضافة من فصول الكتاب.
+محقق الاحتيال من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 

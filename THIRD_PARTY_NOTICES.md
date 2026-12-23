@@ -18,6 +18,26 @@ The font files are used unchanged, as published in their Fontsource packages. Th
 * License: SIL Open Font License, Version 1.1
 * Copyright 2019 The Readex Pro Project Authors (https://github.com/ThomasJockin/readexpro)
 
+The page about the game uses three more, in `docs/about/fonts/` with their licence beside them.
+
+### Playpen Sans Arabic
+
+* Package: `@fontsource/playpen-sans-arabic` 5.3.1
+* License: SIL Open Font License, Version 1.1
+* Copyright 2023 The Playpen Sans Project Authors (https://github.com/TypeTogether/Playpen-Sans)
+
+### Bagel Fat One
+
+* Package: `@fontsource/bagel-fat-one` 5.3.1
+* License: SIL Open Font License, Version 1.1
+* Copyright 2022 The Bagel Fat Project Authors (https://github.com/JAMO-TYPEFACE/BagelFat)
+
+### Baloo Bhaijaan 2
+
+* Package: `@fontsource-variable/baloo-bhaijaan-2` 5.3.1
+* License: SIL Open Font License, Version 1.1
+* Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)
+
 ## Icons
 
 ### Lucide
@@ -70,7 +90,7 @@ Tools used only to build and test the project, such as esbuild, TypeScript, Vite
 
 ## SIL Open Font License 1.1
 
-This text applies to Aref Ruqaa and Readex Pro, with the copyright lines given above.
+This text applies to the five typefaces above, with the copyright lines given there.
 
 ```text
 -----------------------------------------------------------

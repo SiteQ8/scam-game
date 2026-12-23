@@ -1,8 +1,4 @@
 /* The notice of a first visit and the tour of the page, in the colours of the tool. */
-@font-face { font-family: 'Guide Alexandria'; font-weight: 400; font-display: swap; src: url('fonts/alexandria-arabic-400.woff2') format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
-@font-face { font-family: 'Guide Alexandria'; font-weight: 600; font-display: swap; src: url('fonts/alexandria-arabic-600.woff2') format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
-@font-face { font-family: 'Guide Alexandria'; font-weight: 400; font-display: swap; src: url('fonts/alexandria-latin-400.woff2') format('woff2'); unicode-range: U+0000-00FF, U+2000-206F, U+20AC; }
-@font-face { font-family: 'Guide Alexandria'; font-weight: 600; font-display: swap; src: url('fonts/alexandria-latin-600.woff2') format('woff2'); unicode-range: U+0000-00FF, U+2000-206F, U+20AC; }
 .sq {
   --bg: #e7edec;
   --edge: #99a1a5;
@@ -13,7 +9,7 @@
   --accent-ink: #7c1424;
   --link: #7c1424;
   --shade: rgba(15,20,26,.78);
-  box-sizing: border-box; color: var(--ink); font-family: 'Guide Alexandria', system-ui, sans-serif; font-size: 1rem; font-weight: 400; line-height: 1.7; letter-spacing: 0; text-align: start; text-transform: none;
+  box-sizing: border-box; color: var(--ink); font-family: 'Readex Pro', system-ui, sans-serif; font-size: 1rem; font-weight: 400; line-height: 1.7; letter-spacing: 0; text-align: start; text-transform: none;
 }
 .sq *, .sq *::before, .sq *::after { box-sizing: border-box; }
 .sq :is(h2, p) { all: unset; display: block; }
@@ -35,7 +31,7 @@ html[lang^='ar'] .sq:not([data-lang]) [data-l='en'], .sq[data-lang='ar'] [data-l
 .sq-notice::backdrop { background: var(--shade); }
 .sq-in { display: grid; gap: 14px; justify-items: start; padding: clamp(22px, 5vw, 36px); }
 .sq-in > img { display: block; width: 52px; height: 52px; }
-.sq-in h2, .sq-card h2 { font-weight: 700; font-size: 1.3125rem; line-height: 1.45; }
+.sq-in h2, .sq-card h2 { font-family: 'Aref Ruqaa', 'Readex Pro', serif; font-weight: 700; font-size: 1.6rem; line-height: 1.35; }
 .sq-in p, .sq-card p { color: var(--soft); }
 .sq-go { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; margin-top: 6px; }
 

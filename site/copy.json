@@ -7,7 +7,7 @@
   "skip": { "en": "Skip to content", "ar": "انتقل إلى المحتوى" },
   "home_link": { "en": "Home", "ar": "الرئيسية" },
   "nav_label": { "en": "Pages of this site", "ar": "صفحات الموقع" },
-  "nav_about": { "en": "About", "ar": "عن اللعبة" },
+  "nav_about": { "en": "How it works", "ar": "كيف تعمل" },
   "nav_tour": { "en": "Tour", "ar": "جولة" },
   "lang_other": { "en": "عربي", "ar": "English" },
   "lang_other_label": { "en": "النسخة العربية", "ar": "English version" },
