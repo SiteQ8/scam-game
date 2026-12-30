@@ -33,7 +33,7 @@
     "@babel/core": "^7.26.0",
     "@capacitor/android": "8.5.3",
     "@capacitor/assets": "^4.0.0",
-    "@capacitor/cli": "8.6.0",
+    "@capacitor/cli": "8.7.2",
     "@capacitor/ios": "8.5.3",
     "@preact/preset-vite": "2.10.6",
     "@types/node": "^22.20.5",
