@@ -535,13 +535,16 @@ svg.defs { position: absolute; width: 0; height: 0; overflow: hidden; }
   .float { display: none; }
 }
 @media (max-width: 420px) {
-  .bar { gap: 12px; }
-  .wordmark { font-size: var(--s); gap: 8px; }
-  .wordmark svg { width: 30px; height: 30px; }
-  .acts { gap: 16px; }
+  .bar { gap: 10px; }
+  .wordmark { font-size: var(--xs); gap: 8px; }
+  .wordmark svg { width: 28px; height: 28px; }
+  .acts { gap: 11px; }
+  .acts a, .acts button { font-size: 15px; }
 }
 @media (max-width: 370px) {
-  .wordmark { font-size: var(--xs); }
-  .acts { gap: 12px; }
-  .acts a, .acts button { font-size: 15px; }
+  .bar { padding-inline: 12px; gap: 8px; }
+  .wordmark { font-size: 15px; gap: 6px; }
+  .wordmark svg { width: 24px; height: 24px; }
+  .acts { gap: 9px; }
+  .acts a, .acts button { font-size: 14px; }
 }
